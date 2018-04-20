@@ -5,7 +5,7 @@
 * 튜토리얼
 * 모드란?
 * 모드를 만들기에 앞서
-** XML
-** C#
-** C# Assembly
+  * XML
+  * C#
+  * C# Assembly
 
