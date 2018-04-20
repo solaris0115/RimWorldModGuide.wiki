@@ -3,7 +3,7 @@
 
 
 * ### 튜토리얼
-  * 모드란?
+  * [모드란?](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/mod%EB%9E%80%3F)
   * 모드를 만들기에 앞서
   * 림월드 시스템 이해하기
 
