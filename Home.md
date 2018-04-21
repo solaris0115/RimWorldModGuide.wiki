@@ -7,7 +7,7 @@
   * [림월드](https://rimworldgame.com/)
   * [NotePad++](https://notepad-plus-plus.org/)
   * [비주얼 스튜디오](https://www.visualstudio.com/ko/vs/community/?rr=https%3A%2F%2Fludeon.com%2Fforums%2Findex.php%3Ftopic%3D33219.msg338626)
-  * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)
+  * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)    
 
 
 ### Modding 시작하기
@@ -15,9 +15,11 @@
 우선 림월드의 기본 디렉토리로 이동합니다.(혹은 사용자 정의 디렉토리)  
 `C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld`  
 
-찾기 힘드시다면 `Steam > 라이브러리 > RimWorld 우클릭 > 속성 > 로컬 파일 > 로컬 폴더 컨텐츠` 보기 로 쉽게 찾으실 수 있습니다.  
-찾으셨다면 Mods 폴더로 이동합니다.  
-새로운 모드 이름을 하나 만듭니다. 제목은 `PlugueGun`  
+찾기 힘드시다면 다음 방법을 통해 찾으실 수 있습니다.  
+`Steam > 라이브러리 > RimWorld 우클릭 > 속성 > 로컬 파일 > 로컬 폴더 컨텐츠 보기` 
+
+찾으셨다면 Mods 폴더로 이동해 새로운 모드 이름을 하나 만듭니다.  
+제목은 `PlugueGun`  
 
 #### 2. PlagueGun 폴더에 About 폴더를 생성
 생성하시면 다음과 같은 구조를 갖게 됩니다.  
