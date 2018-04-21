@@ -1,28 +1,10 @@
 # 림월드 Modding 가이드
 **이 가이드는 림월드 모드 제작자들을 위해 만들었습니다.** 다양한 가이드가 존재하지만 산발적이고 언어적,기술적 문제에 쉽게 직면할 수 있습니다. 이 가이드는 기술적 문제를 단계별로 다루어 모드를 제작하는데 도움이 될 수 있도록 작성했습니다.
 
-**## 튜토리얼**에서는 림월드에서 모드는 무엇이며 어떻게 쓰이고 무엇을 할 수 있는지 설명합니다.
-* ### 튜토리얼
-  * [mod란?](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/mod%EB%9E%80%3F)
-  * mod를 만들기에 앞서
-  * 림월드 시스템 이해하기
+***
 
-* ### 사용되는 언어
-  * XML [기본]
-  * C# [중급]
-  * C# Assembly [심화]
-
-* ### 초급
-  * 모드 기본 생성
-  * 기초 정의
-  * 
-
-* ### 중급
-  * 세팅
-  * 커스텀 클래스
-  * 정의 연결
-  * Hugslib
-
-* ### 고오급
-  * C# 어셈블리란?
-  * Harmony
+* ### 시작하기 앞서 필요한 것
+  * 림월드 정품
+  * [NotePad++](https://notepad-plus-plus.org/)
+  * [비주얼 스튜디오](https://www.visualstudio.com/ko/vs/community/?rr=https%3A%2F%2Fludeon.com%2Fforums%2Findex.php%3Ftopic%3D33219.msg338626)
+  * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)
