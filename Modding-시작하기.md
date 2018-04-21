@@ -3,7 +3,7 @@
 
 ### 1. Mod 폴더 생성
 우선 림월드의 기본 디렉토리로 이동합니다.(혹은 사용자 정의 디렉토리)  
-`C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld`  
+`C:\Program Files (x86)\teamLibrary\steamapps\common\RimWorld`  
 
 찾기 힘드시다면 다음 방법을 통해 찾으실 수 있습니다.  
 `Steam > 라이브러리 > RimWorld 우클릭 > 속성 > 로컬 파일 > 로컬 폴더 컨텐츠 보기` 
@@ -11,7 +11,7 @@
 찾으셨다면 Mods 폴더로 이동해 새로운 모드 이름을 하나 만듭니다.  
 제목은 `PlugueGun`  
 
-#### 2. PlagueGun 폴더에 About 폴더를 생성
+### 2. PlagueGun 폴더에 About 폴더를 생성
 생성하시면 다음과 같은 구조를 갖게 됩니다.  
 ![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/About.png?raw=true)  
 ### 3. About 폴더에 새 텍스트 파일을 만들고 About.xml로 이름을 변경해줍니다.  
