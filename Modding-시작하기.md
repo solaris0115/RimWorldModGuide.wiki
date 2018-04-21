@@ -175,7 +175,7 @@ Defs 폴더 안에 ThingsDefs 폴더도 만들어 줍니다. 만들고나면 아
 마찬가지로 총알도 작업을 해줍니다.  
 
 ```xml
-    <!--==========================총==========================-->
+    <!--==========================총알==========================-->
     <ThingDef ParentName="BaseBullet">
         <defName>PlaugeGun_Bullet</defName>
         <label>plagueGun bullet</label>
