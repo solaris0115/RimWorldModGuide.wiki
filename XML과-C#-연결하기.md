@@ -34,7 +34,7 @@
 방금 추가된 코드는 역병을 부여할 확률과 부여할 상태이상을 정하는것 입니다.  
 95%확률로 역병을 부여하게 됩니다.  
 
-
+다음: [C# 프로그래밍](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/C%23-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 
 
 
