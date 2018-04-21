@@ -9,6 +9,6 @@
   * [비주얼 스튜디오](https://www.visualstudio.com/ko/vs/community/?rr=https%3A%2F%2Fludeon.com%2Fforums%2Findex.php%3Ftopic%3D33219.msg338626)
   * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)    
 
-**[NotePad++]**는 XML 정의 파일을 만들거나 수정혹은 찾을때 사용합니다.  
-**[비주얼 스튜디오]**는 C#을 코딩하거나 어셈블리로 출력해낼때 사용합니다.  
-**[ILSpy, dnSpy]**는 기존의 어셈블리파일(*.dll)을 열어보거나 어셈블리 언어를 살펴볼때 사용합니다.  
+**[NotePad++]** 는 XML 정의 파일을 만들거나 수정혹은 찾을때 사용합니다.  
+**[비주얼 스튜디오]** 는 C#을 코딩하거나 어셈블리로 출력해낼때 사용합니다.  
+**[ILSpy, dnSpy]** 는 기존의 어셈블리파일(*.dll)을 열어보거나 어셈블리 언어를 살펴볼때 사용합니다.  
