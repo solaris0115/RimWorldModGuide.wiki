@@ -23,16 +23,25 @@
 #### 3. About 폴더에 새 텍스트 파일을 만들고 About.xml로 이름을 변경해줍니다.  
 NotePad++에서 xml 형식으로 저장하거나 .txt파일을 만든뒤 확장자를 .xml로 변경하셔도 됩니다.  
 About.xml은 RimWorld 게임내 모드 목록에서 정보를 표시해줍니다.  
-만드셨다면 수정을 해줍시다.
+만들었다면 수정을 해줍시다.
 
     <?xml version="1.0" encoding="utf-8"?>
     <ModMetaData>
         <name>모드 제목</name>
         <author>당신의 이름</author>
-        <targetVersion>0.17.0</targetVersion>  
+        <targetVersion>0.18.0</targetVersion>
         <description>
-            V1.0 This mod adds a plague gun, a weapon that has a chance to give your enemies the plague.
+             테스트용 역병 총
         </description>
     </ModMetaData>
 
-위와 같이 적어줍니다.
+위와 같이 적고 저장해줍시다.
+
+#### 4. 미리보기 이미지
+About 폴더에 적당히 이쁜 Preview.png 혹은 jpeg 형식의 파일을 저장해줍니다.
+480X300 Pixel 크기를 추천하지만 사실 해상도는 큰 의미가 없습니다.
+
+#### 5. 정의 폴더 생성
+About 폴더를 나와 PlagueGun 폴더에 Defs 폴더를 만들어 줍시다.
+###### **Defs**란?
+Defs는 게임내 각종 개체들에 대해 정의를 해줍니다. 예를들어 
