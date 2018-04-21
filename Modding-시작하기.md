@@ -1,5 +1,5 @@
-### Modding 시작하기
-#### 1. Mod 폴더 생성
+## Modding 시작하기
+### 1. Mod 폴더 생성
 우선 림월드의 기본 디렉토리로 이동합니다.(혹은 사용자 정의 디렉토리)  
 `C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld`  
 
@@ -12,7 +12,7 @@
 #### 2. PlagueGun 폴더에 About 폴더를 생성
 생성하시면 다음과 같은 구조를 갖게 됩니다.  
 ![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/About.png?raw=true)  
-#### 3. About 폴더에 새 텍스트 파일을 만들고 About.xml로 이름을 변경해줍니다.  
+### 3. About 폴더에 새 텍스트 파일을 만들고 About.xml로 이름을 변경해줍니다.  
 NotePad++에서 xml 형식으로 저장하거나 .txt파일을 만든뒤 확장자를 .xml로 변경하셔도 됩니다.  
 About.xml은 RimWorld 게임내 모드 목록에서 정보를 표시해줍니다.  
 만들었다면 수정을 합니다.
@@ -23,20 +23,50 @@ About.xml은 RimWorld 게임내 모드 목록에서 정보를 표시해줍니다
         <author>당신의 이름</author>
         <targetVersion>0.18.0</targetVersion>
         <description>
-             테스트용 역병 총
+             여기엔 당신의 모드 설명
         </description>
     </ModMetaData>
 
-위와 같이 적고 저장합니다.
+위와 같이 적고 저장합니다.  
+`targetVersion`에는 당신의 모드가 적용될 림월드의 버전을 적어주시면 됩니다. 현재 모드는 0.18버전입니다.
 
 
-#### 4. 미리보기 이미지
+### 4. 미리보기 이미지
 About 폴더에 적당히 이쁜 Preview.png 혹은 jpeg 형식의 파일을 저장합니다.
 480X300 Pixel 크기를 추천하지만 사실 해상도는 큰 의미가 없습니다.
 
 
-#### 5. 정의 폴더 생성
-About 폴더를 나와 PlagueGun 폴더에 Defs 폴더를 만들어 줍니다.
+### 5. 정의 폴더 생성
+About 폴더를 나와 PlagueGun 폴더에 Defs 폴더를 만들어 줍니다.  
 > ###### **여기서 Defs**란?  
 > Defs는 게임내 각종 개체들에 대해 정의를 해줍니다. C#에서 정의된 개념으로부터 각종 총이나 무기, 장비, 건축물, 상태이상, 동물등 존재하는 모든것을 정의내려주고 그 값을 정해줍니다.  
-> 예를 들어 신규 레일건을 만든다면 그 레일건의 데미지, 가격, 연사속도, 사거리,재료,이미지,사운드등 모든 요소들을 정의를 내려야 합니다.
+> 예를 들어 신규 레일건을 만든다면 그 레일건의 데미지, 가격, 연사속도, 사거리,재료,이미지,사운드등 모든 요소들을 정의를 내려야 합니다.  
+
+Defs 폴더 안에 ThingsDefs 폴더도 만들어 줍니다. 만들고나면 아래와 같은 구조가 되었을 겁니다.  
+`RimWorld> Mods> PlagueGun> Defs> ThingDefs`  
+
+### 6. 정의하기
+이제 ThingDefs 폴더에 RangedWeapon_PlagueGun.xml 파일을 만듭니다.  
+이 파일에서는 두가지 정의를 할것입니다. `역병총과 역병탄환`  
+
+우선 맨위 XML문서임을 알리는 코드를 적습니다.  
+
+    <?xml version="1.0" encoding="utf-8"?>
+
+그리고 앞으로 적힐 데이터가 `정의` 임을 알리는 코드를 달아줍니다.  
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <Defs>
+    </Defs>
+
+이제 총에 대해 정의할 것인데 무엇이 있는지를 모릅니다. 하지만 우린 게임내 존재하는 총들이 무엇이 존재하는지 알고 있습니다.
+다음 위치로 이동합니다.  
+
+`RimWorld\Mods\Core\Defs\ThingDefs_Misc`
+
+해당 위치에는 다양한 개체에 대한 정의가 존재합니다. 그중 우리가 필요한 총에 대한 정의는 Weapons_Guns.xml 입니다.
+
+
+
+
+
