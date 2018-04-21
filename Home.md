@@ -12,7 +12,9 @@
 
 ### Modding 시작하기
 #### 1. Mod 폴더 생성
-우선 림월드의 기본 디렉토리인 `C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld` 로 이동합니다.  
+우선 림월드의 기본 디렉토리로 이동합니다.
+
+ `C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld` 
 (혹은 사용자 정의 디렉토리)  
 찾기 힘드시다면 `Steam > 라이브러리 > RimWorld 우클릭 > 속성 > 로컬 파일 > 로컬 폴더 컨텐츠` 보기 로 쉽게 찾으실 수 있습니다.  
 찾으셨다면 Mods 폴더로 이동합니다.  
