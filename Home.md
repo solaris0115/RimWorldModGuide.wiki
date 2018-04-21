@@ -10,5 +10,12 @@
   * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 
 * ### Modding 시작하기
-1. 폴더 만들기
-  ds
+#### 1. Mod 폴더 만들기
+- 우선 림월드의 기본 디렉토리인 E:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld [^1]
+- 
+
+
+
+
+***
+[^1]: 각주1
