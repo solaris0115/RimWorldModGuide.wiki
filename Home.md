@@ -4,7 +4,11 @@
 ***
 
 * ### 시작하기 앞서 필요한 것
-  * 림월드 정품
+  * [림월드](https://rimworldgame.com/)
   * [NotePad++](https://notepad-plus-plus.org/)
   * [비주얼 스튜디오](https://www.visualstudio.com/ko/vs/community/?rr=https%3A%2F%2Fludeon.com%2Fforums%2Findex.php%3Ftopic%3D33219.msg338626)
   * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)
+
+* ### Modding 시작하기
+1. 폴더 만들기
+  ds
