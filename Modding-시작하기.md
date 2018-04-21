@@ -14,6 +14,8 @@
 ### 2. PlagueGun 폴더에 About 폴더를 생성
 생성하시면 다음과 같은 구조를 갖게 됩니다.  
 ![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/About.png?raw=true)  
+_폴더명이 testmod인건 신경쓰지 맙시다._
+
 ### 3. About 폴더에 새 텍스트 파일을 만들고 About.xml로 이름을 변경해줍니다.  
 NotePad++에서 xml 형식으로 저장하거나 .txt파일을 만든뒤 확장자를 .xml로 변경하셔도 됩니다.  
 About.xml은 RimWorld 게임내 모드 목록에서 정보를 표시해줍니다.  
