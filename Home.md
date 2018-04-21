@@ -9,7 +9,8 @@
   * [비주얼 스튜디오](https://www.visualstudio.com/ko/vs/community/?rr=https%3A%2F%2Fludeon.com%2Fforums%2Findex.php%3Ftopic%3D33219.msg338626)
   * [ILSPY ](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 
-* ### Modding 시작하기
+
+### Modding 시작하기
 #### 1. Mod 폴더 생성
 우선 림월드의 기본 디렉토리인 `C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld` 로 이동합니다.  
 (혹은 사용자 정의 디렉토리)  
