@@ -1,4 +1,6 @@
-## Modding 시작하기
+# Modding 시작하기
+이 챕터에서는 모드를 만들기 위해 가장 기본적인 것들을 만들어 볼것입니다.  
+
 ### 1. Mod 폴더 생성
 우선 림월드의 기본 디렉토리로 이동합니다.(혹은 사용자 정의 디렉토리)  
 `C:\Program Files (x86)\SteamLibrary\steamapps\common\RimWorld`  
