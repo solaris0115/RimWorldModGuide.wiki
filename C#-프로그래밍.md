@@ -51,7 +51,7 @@ namespace Plague
                 var rand = Rand.Value;
                 if (rand <= Def.AddHediffChance)
                 {                   
-                    Messages.Message("역병 발병 성공".Translate(new object[] {
+                    Messages.Message("TST_PlagueBullet_SuccessMessage".Translate(new object[] {
                         this.launcher.Label, hitPawn.Label
                     }), MessageTypeDefOf.NeutralEvent);
 
@@ -70,7 +70,7 @@ namespace Plague
                 }
                 else 
                 {
-                    MoteMaker.ThrowText(hitThing.PositionHeld.ToVector3(), hitThing.MapHeld, "역병 발동 실패".Translate(Def.AddHediffChance), 12f);
+                    MoteMaker.ThrowText(hitThing.PositionHeld.ToVector3(), hitThing.MapHeld, "TST_PlagueBullet_FailureMote".Translate(Def.AddHediffChance), 12f);
                 }
             }
         }
