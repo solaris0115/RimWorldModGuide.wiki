@@ -9,3 +9,4 @@
   * [C# 프로그래밍](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/C%23-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
   * [모드 테스트](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%AA%A8%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
   * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
+  * [마무리](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%A7%88%EB%AC%B4%EB%A6%AC)
