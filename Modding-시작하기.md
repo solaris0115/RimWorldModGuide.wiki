@@ -49,7 +49,7 @@ About 폴더를 나와 PlagueGun 폴더에 Defs 폴더를 만들어 줍니다.
 Defs 폴더 안에 ThingsDefs 폴더도 만들어 줍니다. 만들고나면 아래와 같은 구조가 되었을 겁니다.  
 `RimWorld> Mods> PlagueGun> Defs> ThingDefs` 
 * RimWorld
-  *Mods
+  * Mods
     * PlagueGun
       * About
       * Defs
