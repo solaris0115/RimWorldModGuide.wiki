@@ -15,7 +15,7 @@ XML이 아이템에 대한 정보를 다룬다면 C#에서는 기능과 그 원�
     <ThingDef ParentName="BaseBullet">
         <defName>PlaugeGun_Bullet</defName>
 ```
-이제 이 역병총알에 코딩할 역병총알 클래스를 연결해줍니다.  
+이제 이 역병탄환에 코딩할 역병총알 클래스를 연결해줍니다.  
 ```xml
     <ThingDef Class="Plague.ThingDef_PlagueBullet" ParentName="BaseBullet">
         <defName>PlaugeGun_Bullet</defName>
