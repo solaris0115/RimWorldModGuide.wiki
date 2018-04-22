@@ -1,8 +1,12 @@
 # C# 프로그래밍
-이 챕터에서는 본격적인 C#프로그래밍을 해볼 것 입니다. 기능들을 만들고 새로운 아이템에 대한 클래스를 만들 것입니다.
+이 챕터에서는 본격적인 C#프로그래밍을 해볼 것 입니다. 기능들을 만들고 새로운 아이템에 대한 클래스를 만들 것입니다.  
 
-### 1. 새 클래스 만들기
-새 프로젝트를 만들면서 Class1.cs가 존재 하겠지만 상단에서 `프로젝트>새 항목추가`에서 `클래스`를 찾아 추가하실 수 있습니다.  
+
+새 프로젝트를 만들면서 Class1.cs가 이미 존재 하겠지만 상단에서 `프로젝트>새 항목추가`에서 `클래스`를 찾아 추가하실 수 있습니다.  
+
+### 1. 새로운 탄환에 대한 정의 클래스 만들기  
+새로운 탄환을 정의내리려면 C#으로 작성된 개체의 원형이 필요합니다.  
+따라서 새로운 탄환에 대한 정의 클래스를 만들어 추가적인 정보들을 집어 넣어줍니다.    
 이제 새 클래스를 아래와 같이 만들어 줍니다.   
 ```c#
 using RimWorld;
@@ -12,12 +16,13 @@ namespace Plague
 {
     public class ThingDef_PlagueBullet : ThingDef
     {
-        public float AddHediffChance = 0.05f; //The default chance of adding a hediff.
+        public float AddHediffChance = 0.05f;
         public HediffDef HediffToAdd = HediffDefOf.Plague;
     }
 }
 ```
-
+### 2. 새로운 탄환 기능을 위한 클래스 만들기
+이 클래스는 총알 클래스를 상속받아 총알이 **적중시** 발동할 기능에 대해서 작성할 것입니다.  
 새 클래스를 하나 추가한 뒤 아래와 같이 작성해 줍니다.  
 ```c#
 using RimWorld;
