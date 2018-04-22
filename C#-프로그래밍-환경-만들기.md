@@ -50,4 +50,4 @@
 이렇게 해야 림월드 모드마다 중복된 라이브러리가 들어가는것을 막아 충돌이나 오류를 막을 수 있습니다.  
 
 모두 마치셨다면 아래와 같이 설정이 되었을 것입니다.
-<img src="">
+<img src="https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/%EC%86%94%EB%A3%A8%EC%85%98%20%EC%B0%B8%EC%A1%B0%EC%84%A4%EC%A0%95.png?raw=true">
