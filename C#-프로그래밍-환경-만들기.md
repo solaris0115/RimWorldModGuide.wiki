@@ -3,7 +3,7 @@
 
 ### 1. 새 프로젝트 만들기
 우선 프로그래밍 환경을 준비해야합니다.  
-비주얼 스튜디오를 실행한 뒤 새 프로젝트를 만들어 줍니다.   
+비주얼 스튜디오를 실행한 뒤, 새 프로젝트를 만들어 줍니다.   
 
 <img src="https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/%EC%83%88%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.png">
 
