@@ -53,6 +53,6 @@ Defs 폴더 안에 ThingsDefs 폴더도 만들어 줍니다. 만들고나면 아
     * PlagueGun
       * About
       * Defs
-        * ThingDefs
+       * ThingDefs
 
 다음: [XML 정의하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/XML-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)  
