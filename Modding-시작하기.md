@@ -55,4 +55,7 @@ Defs 폴더 안에 ThingsDefs 폴더도 만들어 줍니다. 만들고나면 아
       * Defs
         - ThingDefs
 
+이제 가장 기초적인 모드의 모양을 갖추었습니다.  
+다음에는 아이템들을 정의하고 그 값들을 정의해 볼 것입니다.
+
 다음: [XML 정의하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/XML-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)  
