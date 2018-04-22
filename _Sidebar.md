@@ -6,3 +6,4 @@
   * [C# 프로그래밍 환경 만들기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/C%23-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%ED%99%98%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0)
   * [C# 프로그래밍](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/C%23-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
   * [모드 테스트](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%AA%A8%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+  * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
