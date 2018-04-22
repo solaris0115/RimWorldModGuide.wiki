@@ -1,6 +1,7 @@
 [Home](https://github.com/jhjjgu0115/RimWorldModGuide/wiki)
 
 * 모드 만들기 [기본]
+  *  [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
   * [Modding 시작하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Modding-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
   * [XML과 C# 연결하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/XML%EA%B3%BC-C%23-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
   * [프로그래밍 환경 만들기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/C%23-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%ED%99%98%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0)
