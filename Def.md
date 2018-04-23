@@ -7,14 +7,14 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
 ***
 ## Def로 찾기
 * ### 림월드 기본 Def
-  * BiomeDef
-  * Body
-  * DamageDef
-  * Drug
+  * BiomeDef(생물 군계 정보)
+  * Body(신체 부위)
+  * DamageDef(피해 유형)
+  * Drug(약물과 마약)
   * DutyDef
   * Effect
-  * FactionDef
-  * GAmeConditionDef
+  * FactionDef(세력)
+  * GameConditionDef
   * HediffDef
   * HediffGiverSetDef
   * InspirationDef
@@ -37,18 +37,26 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
   * Room
   * RuleDef
   * RulePackDef
-  * Scenario
+  * Scenario(시나리오)
   * Site
-  * SkllDef
+  * SkillDef
   * SoundDef
-  * Stat
-  * StoryTeller
+  * Stat(스탯)
+  * StoryTeller(스토리텔러)
   * TaleDef
-  * TerrainDef
-  * ThingCategoryDef
-  * ThingDef-Building
-  * ThingDef-Item
+  * TerrainDef(지형 정보)
+  * ThingCategoryDef(개체 카테고리)
+  * ThingDef-Building(건물)
+  * ThingDef-Item(아이템)
   * ThingDef-Misc
+     * Apparel
+     * Ethereal
+     * Filth
+     * Gas
+     * SkyFaller
+     * Things-Special
+     * Stone (바위,강철파편)
+     * Weapon (무기)
   * ThingDef-Plant
   * ThingDef-Race
   * ThinkTreeDef
