@@ -17,7 +17,7 @@ https://ludeon.com/forums/index.php?topic=33219.msg338626#msg338626
 
 ***
 
-### 모드 제작 상세 가이드
+### [모드 제작 가이드](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%AA%A8%EB%93%9C-%EC%A0%9C%EC%9E%91-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ***
 
