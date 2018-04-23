@@ -7,8 +7,8 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
 ***
 ## Def로 찾기
 * ### 림월드 기본 Def
-  * BiomeDef (생물 군계 정보)
-  * Body (신체 부위)
+  * [BiomeDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#biomedef) (생물 군계 정보)
+  * [Body] (신체 부위)
   * DamageDef (피해 유형)
   * Drug (약물과 마약)
   * DutyDef
