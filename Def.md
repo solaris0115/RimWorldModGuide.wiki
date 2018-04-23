@@ -8,69 +8,69 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
 ## Def로 찾기
 * ### 림월드 기본 Def
   * [BiomeDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#biomedef) (생물 군계 정보)
-  * [Body] (신체 부위)
-  * DamageDef (피해 유형)
-  * Drug (약물과 마약)
-  * DutyDef
-  * Effect
-  * FactionDef (세력)
-  * GameConditionDef
-  * HediffDef
-  * HediffGiverSetDef
-  * InspirationDef
-  * InteractionDef
-  * ItemCollectionGeneratiorDef
-  * JobDef
-  * Joy
-  * Maneuver
-  * MapGeneration
-  * MentalStateDef
-  * Misc
-  * NeedDef
-  * PawnCapacityDef
-  * PawnKindDef_HumanLike
-  * PawnRelationDef
-  * RecipeDef
-  * ResearchProjectDef
-  * RiverDef
-  * RoadDef
-  * Room
-  * RuleDef
-  * RulePackDef
-  * Scenario (시나리오)
-  * Site
-  * SkillDef
-  * SoundDef
-  * Stat (스탯)
-  * StoryTeller (스토리텔러)
-  * TaleDef
-  * TerrainDef (지형 정보)
-  * ThingCategoryDef (개체 카테고리)
-  * ThingDef-Building (건물)
-  * ThingDef-Item (아이템)
-  * ThingDef-Misc
-     * Apparel (의상)
-     * Ethereal (재해,궤도폭격)
-     * Filth
-     * Gas
-     * SkyFaller
-     * Things-Special (불,드랍포드,스파크)
-     * Stone (바위,강철파편)
-     * Weapon (무기)
-  * ThingDef-Plant (식물)
-  * ThingDef-Race (종족)
-  * ThinkTreeDef
-  * ThoughtDef
-  * ToolCapacityDef
-  * TraderKindDef
-  * TrainableDef
-  * TraitDef (특성)
-  * Tutor
-  * WeatherDef
-  * WorkGiverDef
-  * WorkTypeDef
-  * WorldGeneration
-  * WorldObjectDef
+  * [Body](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (신체 부위)
+  * [DamageDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (피해 유형)
+  * [Drug](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (약물과 마약)
+  * [DutyDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Effect](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [FactionDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (세력)
+  * [GameConditionDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [HediffDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [HediffGiverSetDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [InspirationDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [InteractionDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [ItemCollectionGeneratiorDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [JobDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Joy](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Maneuver](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [MapGeneration](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [MentalStateDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Misc](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [NeedDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [PawnCapacityDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [PawnKindDef_HumanLike](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [PawnRelationDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [RecipeDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [ResearchProjectDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [RiverDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [RoadDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Room](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [RuleDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [RulePackDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Scenario](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (시나리오)
+  * [Site](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [SkillDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [SoundDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [Stat](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (스탯)
+  * [StoryTeller](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (스토리텔러)
+  * [TaleDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#)
+  * [TerrainDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (지형 정보)
+  * [ThingCategoryDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (개체 카테고리)
+  * [ThingDef-Building](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#) (건물)
+  * [ThingDef-Item](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ThingDef-Item) (아이템)
+  * [ThingDef-Misc](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ThingDef-Misc)
+     * [Apparel](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Apparel) (의상)
+     * [Ethereal](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Ethereal) (재해,궤도폭격)
+     * [Filth](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Filth)
+     * [Gas](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Gas)
+     * [SkyFaller](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#SkyFaller)
+     * [Things-Special](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Things-Special) (불,드랍포드,스파크)
+     * [Stone](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Stone) (바위,강철파편)
+     * [Weapon](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Weapon) (무기)
+  * [ThingDef-Plant](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ThingDef) (식물)
+  * [ThingDef-Race](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ThingDef) (종족)
+  * [ThinkTreeDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ThinkTreeDef)
+  * [ThoughtDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ThoughtDef)
+  * [ToolCapacityDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ToolCapacityDef)
+  * [TraderKindDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#TraderKindDef)
+  * [TrainableDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#TrainableDef)
+  * [TraitDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#TraitDef) (특성)
+  * [Tutor](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Tutor)
+  * [WeatherDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#WeatherDef)
+  * [WorkGiverDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#WorkGiverDef)
+  * [WorkTypeDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#WorkTypeDef)
+  * [WorldGeneration](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#WorldGeneration)
+  * [WorldObjectDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#WorldObjectDef)
 * ### 커스텀 Def
   * #### CombatExtended
     * Ammo
