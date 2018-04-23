@@ -57,7 +57,7 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
      * [Things-Special](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#things-special) (불,드랍포드,스파크)
      * [Stone](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#stone) (바위,강철파편)
      * [Weapon](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#weapon) (무기)
-  * [ThingDef-Plant](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#thingdef-palnt) (식물)
+  * [ThingDef-Plant](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#thingdef-plant) (식물)
   * [ThingDef-Race](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#thingdef-race) (종족)
   * [ThinkTreeDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#thinktreedef)
   * [ThoughtDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#thoughtdef)
