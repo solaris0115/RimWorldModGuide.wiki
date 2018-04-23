@@ -13,7 +13,7 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
   * Drug (약물과 마약)
   * DutyDef
   * Effect
-  * FactionDef(세력)
+  * FactionDef (세력)
   * GameConditionDef
   * HediffDef
   * HediffGiverSetDef
@@ -57,14 +57,14 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
      * Things-Special (불,드랍포드,스파크)
      * Stone (바위,강철파편)
      * Weapon (무기)
-  * ThingDef-Plant(식물)
-  * ThingDef-Race(종족)
+  * ThingDef-Plant (식물)
+  * ThingDef-Race (종족)
   * ThinkTreeDef
   * ThoughtDef
   * ToolCapacityDef
   * TraderKindDef
   * TrainableDef
-  * TraitDef(특성)
+  * TraitDef (특성)
   * Tutor
   * WeatherDef
   * WorkGiverDef
@@ -127,70 +127,70 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
 
 ***
 * ### 림월드 기본 Def
-  * BiomeDef (생물 군계 정보)
-  * Body (신체 부위)
-  * DamageDef (피해 유형)
-  * Drug (약물과 마약)
-  * DutyDef
-  * Effect
-  * FactionDef(세력)
-  * GameConditionDef
-  * HediffDef
-  * HediffGiverSetDef
-  * InspirationDef
-  * InteractionDef
-  * ItemCollectionGeneratiorDef
-  * JobDef
-  * Joy
-  * Maneuver
-  * MapGeneration
-  * MentalStateDef
-  * Misc
-  * NeedDef
-  * PawnCapacityDef
-  * PawnKindDef_HumanLike
-  * PawnRelationDef
-  * RecipeDef
-  * ResearchProjectDef
-  * RiverDef
-  * RoadDef
-  * Room
-  * RuleDef
-  * RulePackDef
-  * Scenario (시나리오)
-  * Site
-  * SkillDef
-  * SoundDef
-  * Stat
-  * StoryTeller
-  * TaleDef
-  * TerrainDef
-  * ThingCategoryDef
-  * ThingDef-Building
-  * ThingDef-Item
-  * ThingDef-Misc
-     * Apparel
-     * Ethereal
-     * Filth
-     * Gas
-     * SkyFaller
-     * Things-Special
-     * Stone 
-     * Weapon
-  * ThingDef-Plant
-  * ThingDef-Race
-  * ThinkTreeDef
-  * ThoughtDef
-  * ToolCapacityDef
-  * TraderKindDef
-  * TrainableDef
-  * TraitDef(특성)
-  * Tutor
-  * WeatherDef
-  * WorkGiverDef
-  * WorkTypeDef
-  * WorldGeneration
-  * WorldObjectDef
+  * #### BiomeDef
+  * #### Body
+  * #### DamageDef
+  * #### Drug
+  * #### DutyDef
+  * #### Effect
+  * #### FactionDef
+  * #### GameConditionDef
+  * #### HediffDef
+  * #### HediffGiverSetDef
+  * #### InspirationDef
+  * #### InteractionDef
+  * #### ItemCollectionGeneratiorDef
+  * #### JobDef
+  * #### Joy
+  * #### Maneuver
+  * #### MapGeneration
+  * #### MentalStateDef
+  * #### Misc
+  * #### NeedDef
+  * #### PawnCapacityDef
+  * #### PawnKindDef_HumanLike
+  * #### PawnRelationDef
+  * #### RecipeDef
+  * #### ResearchProjectDef
+  * #### RiverDef
+  * #### RoadDef
+  * #### Room
+  * #### RuleDef
+  * #### RulePackDef
+  * #### Scenario (시나리오)
+  * #### Site
+  * #### SkillDef
+  * #### SoundDef
+  * #### Stat
+  * #### StoryTeller
+  * #### TaleDef
+  * #### TerrainDef
+  * #### ThingCategoryDef
+  * #### ThingDef-Building
+  * #### ThingDef-Item
+  * #### ThingDef-Misc
+     * ##### Apparel
+     * ##### Ethereal
+     * ##### Filth
+     * ##### Gas
+     * ##### SkyFaller
+     * ##### Things-Special
+     * ##### Stone 
+     * ##### Weapon
+  * #### ThingDef-Plant
+  * #### ThingDef-Race
+  * #### ThinkTreeDef
+  * #### ThoughtDef
+  * #### ToolCapacityDef
+  * #### TraderKindDef
+  * #### TrainableDef
+  * #### TraitDef(특성)
+  * #### Tutor
+  * #### WeatherDef
+  * #### WorkGiverDef
+  * #### WorkTypeDef
+  * #### WorldGeneration
+  * #### WorldObjectDef
 * ### 커스텀 Def
   * #### CombatExtended
     * Ammo
