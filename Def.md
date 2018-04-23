@@ -2,7 +2,7 @@
 Ctrl + F로 필요한 정의내용을 찾으세요.
 
 * [Def로 찾기[영문]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#def%EB%A1%9C-%EC%B0%BE%EA%B8%B0)
-* 관계단어로 찾기[한글]
+* [관계단어로 찾기[한글]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#%EA%B4%80%EA%B3%84%EB%8B%A8%EC%96%B4%EB%A1%9C-%EC%B0%BE%EA%B8%B0)
 
 ***
 ## Def로 찾기
