@@ -127,70 +127,73 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
 
 ***
 * ### 림월드 기본 Def
-  * #### BiomeDef
-  * #### Body
-  * #### DamageDef
-  * #### Drug
-  * #### DutyDef
-  * #### Effect
-  * #### FactionDef
-  * #### GameConditionDef
-  * #### HediffDef
-  * #### HediffGiverSetDef
-  * #### InspirationDef
-  * #### InteractionDef
-  * #### ItemCollectionGeneratiorDef
-  * #### JobDef
-  * #### Joy
-  * #### Maneuver
-  * #### MapGeneration
-  * #### MentalStateDef
-  * #### Misc
-  * #### NeedDef
-  * #### PawnCapacityDef
-  * #### PawnKindDef_HumanLike
-  * #### PawnRelationDef
-  * #### RecipeDef
-  * #### ResearchProjectDef
-  * #### RiverDef
-  * #### RoadDef
-  * #### Room
-  * #### RuleDef
-  * #### RulePackDef
-  * #### Scenario
-  * #### Site
-  * #### SkillDef
-  * #### SoundDef
-  * #### Stat
-  * #### StoryTeller
-  * #### TaleDef
-  * #### TerrainDef
-  * #### ThingCategoryDef
-  * #### ThingDef-Building
-  * #### ThingDef-Item
-  * #### ThingDef-Misc
-     * ##### Apparel
-     * ##### Ethereal
-     * ##### Filth
-     * ##### Gas
-     * ##### SkyFaller
-     * ##### Things-Special
-     * ##### Stone 
-     * ##### Weapon
-  * #### ThingDef-Plant
-  * #### ThingDef-Race
-  * #### ThinkTreeDef
-  * #### ThoughtDef
-  * #### ToolCapacityDef
-  * #### TraderKindDef
-  * #### TrainableDef
-  * #### TraitDef
-  * #### Tutor
-  * #### WeatherDef
-  * #### WorkGiverDef
-  * #### WorkTypeDef
-  * #### WorldGeneration
-  * #### WorldObjectDef
+ #### BiomeDef
+**바이옴**은 `툰드라, 온대림, 열대우림, 사막, 빙상 등..`과 같이 기후 조건에 따라 그 지역에 분포하는 동식물 군집을 가르킵니다.  
+따라서 생물 군계가 바뀜에 따라 `기온범위, 강수량, 바닥, 지형 생성방법, 동식물, 이벤트 등..`이 정의 되어야 합니다.  
+생물 군계간 관계는 [WorldGeneration](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#worldgeneration)에서 확인 가능합니다.  
+ #### Body
+ #### DamageDef
+ #### Drug
+ #### DutyDef
+ #### Effect
+ #### FactionDef
+ #### GameConditionDef
+ #### HediffDef
+ #### HediffGiverSetDef
+ #### InspirationDef
+ #### InteractionDef
+ #### ItemCollectionGeneratiorDef
+ #### JobDef
+ #### Joy
+ #### Maneuver
+ #### MapGeneration
+ #### MentalStateDef
+ #### Misc
+ #### NeedDef
+ #### PawnCapacityDef
+ #### PawnKindDef_HumanLike
+ #### PawnRelationDef
+ #### RecipeDef
+ #### ResearchProjectDef
+ #### RiverDef
+ #### RoadDef
+ #### Room
+ #### RuleDef
+ #### RulePackDef
+ #### Scenario
+ #### Site
+ #### SkillDef
+ #### SoundDef
+ #### Stat
+ #### StoryTeller
+ #### TaleDef
+ #### TerrainDef
+ #### ThingCategoryDef
+ #### ThingDef-Building
+ #### ThingDef-Item
+ #### ThingDef-Misc
+ ##### Apparel
+ ##### Ethereal
+ ##### Filth
+ ##### Gas
+ ##### SkyFaller
+ ##### Things-Special
+ ##### Stone 
+ ##### Weapon
+ #### ThingDef-Plant
+ #### ThingDef-Race
+ #### ThinkTreeDef
+ #### ThoughtDef
+ #### ToolCapacityDef
+ #### TraderKindDef
+ #### TrainableDef
+ #### TraitDef
+ #### Tutor
+ #### WeatherDef
+ #### WorkGiverDef
+ #### WorkTypeDef
+ #### WorldGeneration
+ #### WorldObjectDef
 * ### 커스텀 Def
   * #### CombatExtended
     * Ammo
