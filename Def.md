@@ -1,3 +1,96 @@
+# Def
+Ctrl + F로 필요한 정의내용을 찾으세요.
+
+* Def로 찾기[영문]
+* 관계단어로 찾기[한글]
+
+***
+* ### 림월드 기본 Def
+  * BiomeDef
+  * Body
+  * DamageDef
+  * Drug
+  * DutyDef
+  * Effect
+  * FactionDef
+  * GAmeConditionDef
+  * HediffDef
+  * HediffGiverSetDef
+  * InspirationDef
+  * InteractionDef
+  * ItemCollectionGeneratiorDef
+  * JobDef
+  * Joy
+  * Maneuver
+  * MapGeneration
+  * MentalStateDef
+  * Misc
+  * NeedDef
+  * PawnCapacityDef
+  * PawnKindDef_HumanLike
+  * PawnRelationDef
+  * RecipeDef
+  * ResearchProjectDef
+  * RiverDef
+  * RoadDef
+  * Room
+  * RuleDef
+  * RulePackDef
+  * Scenario
+  * Site
+  * SkllDef
+  * SoundDef
+  * Stat
+  * StoryTeller
+  * TaleDef
+  * TerrainDef
+  * ThingCategoryDef
+  * ThingDef-Building
+  * ThingDef-Item
+  * ThingDef-Misc
+  * ThingDef-Plant
+  * ThingDef-Race
+  * ThinkTreeDef
+  * ThoughtDef
+  * ToolCapacityDef
+  * TraderKindDef
+  * TrainableDef
+  * TraitDef
+  * Tutor
+  * WeatherDef
+  * WorkGiverDef
+  * WorkTypeDef
+  * WorldGeneration
+  * WorldObjectDef
+* ### 커스텀 Def
+  * #### CombatExtended
+    * Ammo
+    * Body
+    * DamageDef
+    * Effect
+    * HediffDef
+    * JobDef
+    * ManeuverDef
+    * Misc
+    * PawnKindDef
+    * ResearchProjectDef
+    * RulePackDef
+    * SoundDef
+    * Stat
+    * StuffCategoryDef
+    * ThingCategoryDef
+    * ThingDef-Building
+    * ThingDef-Item
+    * ThingDef-Mise
+    * ThingDef-Plant
+    * ThoughtDef
+    * ToolCapacityDef
+    * TraitDef
+    * Tutor
+    * WorkGiverDef
+
+***
+
 # Def 
 이 문서에서는 각종 Def에 대한 XML 정보들을 다룹니다. 모더들이 보다 쉽게 자신이 만들고자 하는 정의를 찾아서 만드는데 도움이 되었으면 합니다.
 
