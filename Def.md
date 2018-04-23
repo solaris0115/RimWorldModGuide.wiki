@@ -37,7 +37,7 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
   * [Room](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#room)
   * [RuleDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#ruledef)
   * [RulePackDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#rulepackdef)
-  * [Scenario](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#scenario) (시나리오)
+  * [Scenario](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#Scenario) (시나리오)
   * [Site](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#site)
   * [SkillDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#skilldef)
   * [SoundDef](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Def#sounddef)
@@ -157,7 +157,7 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
   * #### Room
   * #### RuleDef
   * #### RulePackDef
-  * #### Scenario (시나리오)
+  * #### Scenario
   * #### Site
   * #### SkillDef
   * #### SoundDef
@@ -184,7 +184,7 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
   * #### ToolCapacityDef
   * #### TraderKindDef
   * #### TrainableDef
-  * #### TraitDef(특성)
+  * #### TraitDef
   * #### Tutor
   * #### WeatherDef
   * #### WorkGiverDef
