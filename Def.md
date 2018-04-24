@@ -152,6 +152,12 @@ wildPlants - 식물 생성 비율 [ThingDef에서 정의된 defName]
 wildAnimals - 동물 생성 비율 [ThingDef에서 정의된 defName]  
 allowedPackAnimals - 지날 수 있는 동물 무리 [ThingDef에서 정의된 defName]  
  #### Body
+**신체**는 부위별로 Pawn으로 분류되는 모든 개체가 갖는 정보입니다. 각각의 Pawn마다 신체 부위들을 갖고 있습니다. 정의된 신체들은 피해를 입을 수 있고 또한 파괴, 교체, 치료 등이 가능합니다.  
+
+corePart - 파괴되면 사망하게되는 신체 부위입니다. 대체적으로 몸통입니다.
+
+
+
  #### DamageDef
  #### Drug
  #### DutyDef
