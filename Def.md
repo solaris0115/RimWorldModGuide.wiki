@@ -128,9 +128,29 @@ Ctrl + F로 필요한 정의내용을 찾으세요.
 ***
 * ### 림월드 기본 Def
  #### BiomeDef
-**바이옴**은 `툰드라, 온대림, 열대우림, 사막, 빙상 등..`과 같이 기후 조건에 따라 그 지역에 분포하는 동식물 군집을 가르킵니다.  
-따라서 생물 군계가 바뀜에 따라 `기온범위, 강수량, 바닥, 지형 생성방법, 동식물, 이벤트 등..`이 정의 되어야 합니다.  
-생물 군계간 생성조건에 관한것은 [BiomeWorker]()에서 확인이 가능합니다. 이것은 코드레벨에서 정의되어있습니다.  
+**바이옴**은 `툰드라, 온대림, 열대우림, 사막, 빙상 등..`과 같이 기후 조건에 따라 그 지역에 분포하는 동식물 군집을 가르킵니다. 따라서 생물 군계가 바뀜에 따라 `기온범위, 강수량, 바닥, 지형 생성방법, 동식물, 이벤트 등..`이 정의 되어야 합니다. 생물 군계간 생성조건에 관한것은 [BiomeWorker]()에서 확인이 가능합니다. 이것은 코드레벨에서 정의되어있습니다.  
+
+**BiomeDef**  
+defName - 정의명  
+label - 고유 라벨  
+description - 설명  
+workerClass - 연결할 BiomeWorker 클래스  
+animalDensity - 동물 밀도[낮을수록 듬성]  
+plantDensity - 식물 밀도 [낮을수록 듬성]  
+factionBaseSelectionWeight - 세력 선택시 사용될 가중치  
+pathCost_계절 - 해당 바이옴을 지날때 계절별 시간값 [1시간 + pathCost X 2500]  
+texture 바이옴 텍스쳐 [textures/World/Biomes/...]  
+soundsAmbient - 환경음 [SoundDef에서 정의된 defName]  
+diseaseMtbDays - 질병 발생 주기 [몇 일]  
+diseaseInc - 질병 종류 [IncidentDef에서 정의된 defName]
+commonality - 발생율?
+terrain - 지형정보는 1차적으로 지형을 쭉 깔고 2차적으로 다양한 특징적 토양을 깔아주는 방식으로 작동합니다.
+terrainsByFertility - 1차 지형 비율 [토양,기름진토양,빙상등..]
+terrainPatchMakers - 2차 지형 비율과 펠린노이즈값 [습지나 깊은물, 얕은물,기름진토양 등..] 
+baseWeatherCommonalities - 날씨 발생율 [WeatherDef에서 정의된 defName]
+wildPlants - 식물 생성 비율 [ThingDef에서 정의된 defName]
+wildAnimals - 동물 생성 비율 [ThingDef에서 정의된 defName]
+allowedPackAnimals - 지날 수 있는 동물 무리 [ThingDef에서 정의된 defName]
  #### Body
  #### DamageDef
  #### Drug
