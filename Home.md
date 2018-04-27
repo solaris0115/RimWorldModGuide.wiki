@@ -24,3 +24,5 @@
 C#과 C# 어셈블리 IL에 대한 충분한 이해가 요구됩니다.  
 
 ### [링크 모음](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC)
+모드를 만드는데 참고되는 링크들 입니다.  
+본 가이드 또한 위 링크들을 다수 참고하여 제작되었습니다.  
