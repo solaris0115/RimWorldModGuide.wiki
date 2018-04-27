@@ -17,7 +17,7 @@
   * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
 
 ### [Hugslib [중급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Hugslib)
-저도 아직은 안써봤습니다.  
+_저도 아직은 안써봤습니다.  _
 
 ### [Harmony [상급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
 하모니 라이브러리를 통해 기존의 림월드 라이브러리나 타인의 모드에 접근,제어하는 방법을 알아가는 과정입니다.  
