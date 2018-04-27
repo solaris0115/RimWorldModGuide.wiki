@@ -2,7 +2,7 @@
 **이 가이드는 림월드 모드 제작자들을 위해 만들었습니다.** 웹상에는 다양한 가이드가 존재하지만 산발적이고 언어적,기술적 문제에 쉽게 직면할 수 있습니다. 이 가이드는 기술적 문제를 단계별로 다루어 모드를 제작하는데 도움이 될 수 있도록 작성했습니다.
 
 ***
-### 모드 만들기 [무작정 따라하기]
+### 모드 만들기 [초급]
   * [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
   * [Modding 시작하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Modding-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
   * [XML 정의하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/XML-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)  
