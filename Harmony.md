@@ -21,7 +21,7 @@
 ### 간단한 예제
 게임 시작시 나오는 메인화면[행성]을 하모니를 통해 교체하는 예제입니다.  
 
-아래는 림월드 메인 배경을 그리는 오리지널 코드입니다.
+아래는 림월드 메인 배경을 그리는 기존의 코드입니다.
 ```c#
 namespace RimWorld
 {
@@ -33,6 +33,7 @@ namespace RimWorld
 
 		public override void BackgroundOnGUI()
 		{
+                        //원본배경의 크기를 잰뒤 현재 화면에 맞춰준다.
 			bool flag = true;
 			if ((float)UI.screenWidth > (float)UI.screenHeight * (UI_BackgroundMain.BGPlanetSize.x / UI_BackgroundMain.BGPlanetSize.y))
 			{
@@ -51,6 +52,7 @@ namespace RimWorld
 				float num2 = (float)UI.screenWidth * (UI_BackgroundMain.BGPlanetSize.y / UI_BackgroundMain.BGPlanetSize.x);
 				position = new Rect(0f, (float)(UI.screenHeight / 2) - num2 / 2f, width, num2);
 			}
+                        //현재의 화면에 그림을 그려준다.(가로를 기준으로 세로비율을 맞춘다.)
 			GUI.DrawTexture(position, UI_BackgroundMain.BGPlanet, ScaleMode.ScaleToFit);
 		}
 	}
@@ -58,7 +60,7 @@ namespace RimWorld
 
 ```
 
-아래는 하모니를 통해 커스텀 메인화면을 만드는 코드 입니다.
+아래는 하모니를 통해 사용자 지정 메인화면을 만드는 코드 입니다.
 ```c#
 using Harmony;
 using RimWorld;
@@ -83,6 +85,7 @@ namespace Solaris
     [HarmonyPatch(typeof(UI_BackgroundMain)), HarmonyPatch("BackgroundOnGUI")]
     internal class BackGroundChanger
     {
+        //본 모드의 사용자 지정 주소로 변경
         static readonly Texture2D CustomBackground = ContentFinder<Texture2D>.Get("UI/Icons/Background", true);
         internal static readonly Vector2 MainBackgroundSize = new Vector2(CustomBackground.width, CustomBackground.height);
 
@@ -94,16 +97,18 @@ namespace Solaris
                 float num = (float)UI.screenWidth * (MainBackgroundSize.y / MainBackgroundSize.x);
                 GUI.DrawTexture(new Rect(0f, (float)UI.screenHeight / 2f - num / 2f, width, num), CustomBackground, ScaleMode.ScaleToFit, true);
             }
+            //false일경우 기존의 코드 미실행.
+            //true면 실행[true일경우 prefix의 사용자 지정 배경이 그려진 뒤 기존의 그림이 그려짐으로 기존의 그림이 나옴.
             return false;
         }
     }
 }
 ```
-이후 해당 모드폴더에 `Textures/UI/Icons/Background.png`의 커스텀 메인화면을 넣으면 됩니다.  
+이후 해당 모드폴더에 `Textures/UI/Icons/Background.png`의 사용자 지정 메인화면을 넣으면 됩니다.  
   
 위 코드는 하모니의 Prefix를 이용해 만들어졌습니다.
-오리지널 코드인 `UI_BackgroundMain.BackgroundOnGUI()`가 실행되기 전  
-새로만든 코드가 먼저 동작하고 이후 오리지널 코드는 동작하지 않는 방식입니다.  
+기존의 코드인 `UI_BackgroundMain.BackgroundOnGUI()`가 실행되기 전  
+새로만든 코드가 먼저 동작하고 이후 기존의 코드는 동작하지 않는 방식입니다.  
 물론 이것외 `Postfix, transpiler`를 통해 동일한 기능을 만들 수 있습니다.  
 
 이로써 간단하게 하모니가 무엇을 하는지 
