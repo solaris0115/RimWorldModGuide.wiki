@@ -21,7 +21,10 @@ https://ludeon.com/forums/index.php?topic=33219.msg338626#msg338626
 ### [모드 제작 가이드](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%AA%A8%EB%93%9C-%EC%A0%9C%EC%9E%91-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ***
+### [Hugslib [중급](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
 
-### [Harmony[상급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
+### [Harmony [상급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
+하모니 라이브러리를 통해 기존의 림월드 라이브러리나 타인의 모드에 접근,제어하는 방법을 알아가는 과정입니다.  
+C#과 C# 어셈블리 IL에 대한 충분한 이해가 요구됩니다.  
 
 
