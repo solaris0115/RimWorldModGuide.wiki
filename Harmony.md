@@ -114,5 +114,5 @@ namespace Solaris
 이로써 간단하게 하모니가 무엇을 하는지 알아 보았습니다.  
 
 하모니에 대한 자세한 내용은 다음 문서를 참고하세요.  
-다음:  
+다음: [목차](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony-%EB%AA%A9%EC%B0%A8)
 
