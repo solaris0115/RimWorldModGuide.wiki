@@ -18,78 +18,93 @@
 프로젝트 내에 하모니dll을 추가하고 이후 `ILMerge`와 같은 도구로 어셈블리 출력물에 합치세요.  
 하모니 라이브러리의 이름은 `0Harmony.dll`입니다.  
 
+### 간단한 예제
+게임 시작시 나오는 메인화면[행성]을 하모니를 통해 교체하는 예제입니다.  
 
-### 간단한 예
-다음은 구체적인 예 입니다. 하모니는 모든 응용프로그램 및 코드와 함께 작동 가능합니다.  
-
-다음은 곤충 군락이 생성하는 곤충들에 대한 예제입니다.  
-곤충 군락에서 생성되는 개체들은 XML로 정의되어 있지 않고 코드를 통해 추가되어 있습니다.  
-따라서 곤충 군락에서 메가스파이더만 생성되지 않게 하기 위해서 아래와 같은 방법을 통해 변경할 수 있습니다.  
-
-#### 오리지널 코드
+아래는 림월드 메인 배경을 그리는 오리지널 코드입니다.
 ```c#
-//RimWorld.Hive Original Code
-private bool TrySpawnPawn(out Pawn pawn)
-{
-	if (!this.canSpawnPawns)
-	{
-		pawn = null;
-		return false;
-	}
-	List<PawnKindDef> list = new List<PawnKindDef>();
-	list.Add(PawnKindDefOf.Megascarab);//메가스캐럽
-	list.Add(PawnKindDefOf.Spelopede);//스펠로피드
-	list.Add(PawnKindDefOf.Megaspider);//메가스파이더
-        //를 스폰리스트에 추가.
-        ...
-}
-```
-
-#### 하모니(Prefix)를 통해 교체한 코드
-`Prefix`를 통해 기존의 Hive 코드가 실행되기 전 아래의 코드가 실행되고 
-```c#
-using System;
-using Verse;
-using Harmony;
-using System.Reflection;
-
-namespace HarmonyTest
+namespace RimWorld
 {
 	[StaticConstructorOnStartup]
-	class Main
+	public class UI_BackgroundMain : UIMenuBackground
 	{
-		static Main()
-		{
-			var harmony = HarmonyInstance.Create("com.github.harmony.rimworld.mod.example");
-			harmony.PatchAll(Assembly.GetExecutingAssembly());
-		}
-	}
+		private static readonly Vector2 BGPlanetSize = new Vector2(2048f, 1280f);
+		private static readonly Texture2D BGPlanet = ContentFinder<Texture2D>.Get("UI/HeroArt/BGPlanet", true);
 
-	[HarmonyPatch(typeof(Hive))]
-	[HarmonyPatch("TrySpawnPawn")]
-	[HarmonyPatch(new Type[] { typeof(Pawn) })]
-	class Patch
-	{
-		static bool Prefix(Out Pawn pawn)
+		public override void BackgroundOnGUI()
 		{
-			if (!this.canSpawnPawns)
-        		{
-				pawn = null;
-				return false;
+			bool flag = true;
+			if ((float)UI.screenWidth > (float)UI.screenHeight * (UI_BackgroundMain.BGPlanetSize.x / UI_BackgroundMain.BGPlanetSize.y))
+			{
+				flag = false;
 			}
-			List<PawnKindDef> list = new List<PawnKindDef>();
-			list.Add(PawnKindDefOf.Megascarab);//메가스캐럽
-			list.Add(PawnKindDefOf.Spelopede);//스펠로피드
-			//메가스파이더만 삭제.
-			//를 스폰리스트에 추가.
-
-			...
-
-			return false;
+			Rect position;
+			if (flag)
+			{
+				float height = (float)UI.screenHeight;
+				float num = (float)UI.screenHeight * (UI_BackgroundMain.BGPlanetSize.x / UI_BackgroundMain.BGPlanetSize.y);
+				position = new Rect((float)(UI.screenWidth / 2) - num / 2f, 0f, num, height);
+			}
+			else
+			{
+				float width = (float)UI.screenWidth;
+				float num2 = (float)UI.screenWidth * (UI_BackgroundMain.BGPlanetSize.y / UI_BackgroundMain.BGPlanetSize.x);
+				position = new Rect(0f, (float)(UI.screenHeight / 2) - num2 / 2f, width, num2);
+			}
+			GUI.DrawTexture(position, UI_BackgroundMain.BGPlanet, ScaleMode.ScaleToFit);
 		}
 	}
 }
+
 ```
 
+아래는 하모니를 통해 커스텀 메인화면을 만드는 코드 입니다.
+```c#
+using Harmony;
+using RimWorld;
+using System.Reflection;
+using UnityEngine;
+using Verse;
+using System;
 
+namespace Solaris
+{
+    [StaticConstructorOnStartup]
+    internal static class Starter
+    {
+        static readonly Type patchType = typeof(Solaris);
+
+        static Solaris()
+        {
+            HarmonyInstance harmonyInstance = HarmonyInstance.Create("com.Solaris.rimworld.mod");
+            harmonyInstance.PatchAll(Assembly.GetExecutingAssembly());
+        }
+    }
+    [HarmonyPatch(typeof(UI_BackgroundMain)), HarmonyPatch("BackgroundOnGUI")]
+    internal class BackGroundChanger
+    {
+        static readonly Texture2D CustomBackground = ContentFinder<Texture2D>.Get("UI/Icons/Background", true);
+        internal static readonly Vector2 MainBackgroundSize = new Vector2(CustomBackground.width, CustomBackground.height);
+
+        static bool Prefix()
+        {
+            if (CustomBackground != null)
+            {
+                float width = (float)UI.screenWidth;
+                float num = (float)UI.screenWidth * (MainBackgroundSize.y / MainBackgroundSize.x);
+                GUI.DrawTexture(new Rect(0f, (float)UI.screenHeight / 2f - num / 2f, width, num), CustomBackground, ScaleMode.ScaleToFit, true);
+            }
+            return false;
+        }
+    }
+}
+```
+이후 해당 모드폴더에 `Textures/UI/Icons/Background.png`의 커스텀 메인화면을 넣으면 됩니다.  
+  
+위 코드는 하모니의 Prefix를 이용해 만들어졌습니다.
+오리지널 코드인 `UI_BackgroundMain.BackgroundOnGUI()`가 실행되기 전  
+새로만든 코드가 먼저 동작하고 이후 오리지널 코드는 동작하지 않는 방식입니다.  
+물론 이것외 `Postfix, transpiler`를 통해 동일한 기능을 만들 수 있습니다.  
+
+이로써 간단하게 하모니가 무엇을 하는지 
 
