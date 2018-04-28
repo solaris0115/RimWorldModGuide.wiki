@@ -207,7 +207,7 @@ public static class DesertBiome_Patch
 }
 ```
 위와 같이 하면 다음과 같은 결과가 나옵니다.
-![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/IL%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC.png?raw=true)
+![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/%EC%82%AC%EB%A7%89%ED%99%94.png?raw=true)
 
 
 
