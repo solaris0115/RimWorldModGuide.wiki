@@ -40,28 +40,6 @@ Transpilers에는 2가지 선택적 매개 변수가 있습니다.
 * `MethodBase`는 패치된 기존의 함수 그 자체입니다.   
 * `IEnumerable<CodeInstruction>`는 기존 함수에서 실행되는 내부 어셈블리 명령어 집합입니다.
 
-### 간단 예
-```c#
-//Customer클래스의 GetNames함수
-private List<string> GetNames(int count, out Error error)
-
-// prefix
-// Customer클래스는 Static타입이 아닙니다. 따라서 Customer 인스턴스에 접근하려면 Customer __instance파라메터가 필요합니다.
-// 만약 기존 함수에 int count파라메터가 변경되길 원한다면 ref를 추가하셔야 합니다.
-// [이유는 C# 얕은 복사, 깊은 복사 그리고 Struct와 class형 파라메터가 작동방식이 서로 다르기 때문]
-// 기존 함수가 실행되지 않기를 원한다면 bool타입으로 false를 반환
-// 만약 false를 반환할 경우 List<string> __result를 통해 기존함수의 반환값 결정 가능
-static bool Prefix(Customer __instance, List<string> __result, ref int count)
-
-// postfix
-// Error error
-// - does not change any of those
-static void Postfix(List<string> __result, Error error)
-
-// transpiler
-// - wants to use original method
-static IEnumerable<CodeInstruction> Transpiler(MethodBase original, IEnumerable<CodeInstruction> instructions)
-```
 ### 사용 예
 다음 예제들을 통해 각각 패치 함수들이 어떤 방식으로 쓰이는지 알아볼 것 입니다.
 
@@ -129,16 +107,85 @@ internal class DesertBiome_Patch
 * 기존 클래스에서의 멤버변수를 사용할 필요가 없음으로 `__instance`파라메터는 제거
 * `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__return`을 포함
 * `Tile tile`의 멤버를 접근하여 조건검사를 해야함으로 포함
-* 기존 함수가 미실행 되기 원함으로 bool타입의 함수로 작성후 return 값은 false
+* 기존 함수의 반환값을 무시하고 새값을 설정해야함
 
+```c#
+[HarmonyPatch(typeof(BiomeWorker_Desert))]
+[HarmonyPatch("GetScore")]
+[HarmonyPatch(new Type[] { typeof(Tile) })]
+internal class DesertBiome_Patch
+{
+    static void Postfix(ref float __return,Tile tile)
+    {
+        __return = 0;
+        if ((tile.elevation>600)||(tile.elevation < 0))//해발고도 600초과 0미만
+        {
+            __return= - 100f;
+        }
+        if (tile.temperature <35 )//강수량이 600이상이면 0점
+        {
+            __return= 0f;
+        }
+        __return = tile.temperature + 0.0001f; //온도+0.0001점을 반환
+    }
+}
+```
+#### TransPiler
+아무래도 제일 어려운 것 같습니다. 진행하기 이전 이곳을 참고하시며 진행하시기 바랍니다.
+[OpCodes](https://msdn.microsoft.com/ko-kr/library/system.reflection.emit.opcodes_fields(v=vs.110).aspx)
 
+기존 `BiomeWorker_Desert`의 IL코드
+```c#
+.class public auto ansi beforefieldinit RimWorld.BiomeWorker_Desert
+	extends RimWorld.BiomeWorker
+{
+	// Methods
+	.method public hidebysig specialname rtspecialname 
+		instance void .ctor () cil managed 
+	{
+		// Method begins at RVA 0xb3744
+		// Code size 7 (0x7)
+		.maxstack 8
 
+		IL_0000: ldarg.0
+		IL_0001: call instance void RimWorld.BiomeWorker::.ctor()
+		IL_0006: ret
+	} // end of method BiomeWorker_Desert::.ctor
 
+        //여기서부터 GetScore 어셈블리 명령어입니다.
+	.method public hidebysig virtual 
+		instance float32 GetScore (
+			class RimWorld.Planet.Tile tile
+		) cil managed 
+	{
+		// Method begins at RVA 0xb374c
+		// Code size 52 (0x34)
+		.maxstack 8
 
+		IL_0000: ldarg.1
+		IL_0001: callvirt instance bool RimWorld.Planet.Tile::get_WaterCovered()
+		IL_0006: brfalse IL_0011
 
+		IL_000b: ldc.r4 -100
+		IL_0010: ret
 
+		IL_0011: ldarg.1
+		IL_0012: ldfld float32 RimWorld.Planet.Tile::rainfall
+		IL_0017: ldc.r4 600
+		IL_001c: blt.un IL_0027
 
+		IL_0021: ldc.r4 0.0
+		IL_0026: ret
 
+		IL_0027: ldarg.1
+		IL_0028: ldfld float32 RimWorld.Planet.Tile::temperature
+		IL_002d: ldc.r4 0.0001
+		IL_0032: add
+		IL_0033: ret
+	} // end of method BiomeWorker_Desert::GetScore
+
+} // end of class RimWorld.BiomeWorker_Desert
+```
 
 
 
