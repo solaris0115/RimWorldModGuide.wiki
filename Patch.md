@@ -201,13 +201,16 @@ public static class DesertBiome_Patch
 {
     static IEnumerable<CodeInstruction> Transpiler(MethodBase original, IEnumerable<CodeInstruction> instructions)
     {
-        yield return new CodeInstruction(OpCodes.Ldc_R4, 10000f);
-        yield return new CodeInstruction(OpCodes.Ret);
+        yield return new CodeInstruction(OpCodes.Ldc_R4, 10000f);//스택 최상단에 10000f 푸쉬
+        yield return new CodeInstruction(OpCodes.Ret);//제어반환후 10000f를 호출함수 스택최상단에 푸쉬
     }
+   
 }
 ```
 위와 같이 하면 다음과 같은 결과가 나옵니다.
 ![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/%EC%82%AC%EB%A7%89%ED%99%94.png?raw=true)
+
+다음 : [대상함수 지정](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%8C%80%EC%83%81-%ED%95%A8%EC%88%98-%EC%A7%80%EC%A0%95)
 
 
 
