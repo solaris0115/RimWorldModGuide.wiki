@@ -193,28 +193,21 @@ internal class DesertBiome_Patch
 따라서 TransPiler는 IL_0000부터 IL_0033의 16개의 명령어 집합으로 이루어져 있습니다.  
 이것을 전부 지우고 새로운 명령어 집합을 넣으셔도 되고 부분적으로 명령어 분기를 새로 만들어 주셔도 됩니다.  
 
-여기서는 강수량이 300이하면 100을 리턴하도록 변경할 것입니다.
-```c#
-        if (tile.rainfall <= 600f)//강수량이 300이하면
-        {
-            return 100f;
-        }
-```
+이제 아래의 기존 함수를 IL을 이용해 바다고 뭐고 모조리 사막이 나오도록 바꿔보겠습니다.
 ```c#
 [HarmonyPatch(typeof(BiomeWorker_Desert))]
 [HarmonyPatch("GetScore")]
-[HarmonyPatch(new Type[] { typeof(Tile) })]
-internal class DesertBiome_Patch
+public static class DesertBiome_Patch
 {
     static IEnumerable<CodeInstruction> Transpiler(MethodBase original, IEnumerable<CodeInstruction> instructions)
     {
-        bool isFoundMethodInstruction = false;
-        List<CodeInstruction> codes = new List<CodeInstruction>(instructions)
-        for( int i = 0; i<codes.Count; i++ )
- 
+        yield return new CodeInstruction(OpCodes.Ldc_R4, 10000f);
+        yield return new CodeInstruction(OpCodes.Ret);
     }
 }
 ```
+위와 같이 하면 다음과 같은 결과가 나옵니다.
+![](https://github.com/jhjjgu0115/RimWorldModGuide/blob/master/Image/IL%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC.png?raw=true)
 
 
 
