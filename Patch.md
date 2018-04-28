@@ -43,7 +43,67 @@ Transpilers에는 2가지 선택적 매개 변수가 있습니다.
 ### 예제
 다음 예제들을 통해 각각 패치 함수들이 어떤 방식으로 쓰이는지 알아볼 것 입니다.
 
+예제에서 사용될 클래스는 `BiomeWorker_Desert`로 세계지도에서 사막 식생에 대한 정보를 결정합니다.  
+여기서 `BiomeWorker`에서 상속받은 `GetScore`함수를 통해 각각의 바이옴들은 각 타일로부터 식생을 결정하게 됩니다.
+
+각각의 `패치 속성`별로 예제를 보여드릴것 입니다.
+
+#### 기존 함수
+
+* `BiomeWorker_Desert`클래스는 Static 클래스가 아닙니다. 즉 각각의 인스턴스가 존재합니다. 만약 `BiomeWorker_Desert`의 멤버변수를 사용할 일이 있다면 `BiomeWorker __instance`혹은 `BiomeWorker_Desert __instance`라는 매개 변수가 필요합니다.[여기선 아닙니다.]  
+* `GetScore`함수는 `Tile`타입의 파라메터를 가지고있고 그 이름은 `tile`입니다. 동일하게 작성해주어야 합니다.  
+* `GetScore`함수의 반환형은 `float`타입 입니다. 반환값을 임의 지정하고자 한다면 `float __result`를 포함하셔야 합니다.  
+
+```c#
+//RimWorld.BiomeWorker_Desert 
+public class BiomeWorker_Desert : BiomeWorker
+{
+    public override float GetScore(Tile tile)
+    {
+        if (tile.WaterCovered)//해발 고도 0이하면 -100점
+        {
+            return -100f;
+        }
+        if (tile.rainfall >= 600f)//강수량이 600이상이면 0점
+        {
+            return 0f;
+        }
+        return tile.temperature + 0.0001f; //온도+0.0001점을 반환
+    }
+}
+```
+
 #### Prifix
+기존 함수 미실행 + 해발고도 600이하 0이상, 강수량 300이하일 온도는 35도 이상일때만 생성되도록 변경하고자 합니다.
+
+* 기존 클래스에서의 멤버변수를 사용할 필요가 없음으로 `__instance`파라메터는 제거
+* `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__return`을 포함
+* `Tile tile`의 멤버를 접근하여 조건검사를 해야함으로 포함
+* 기존 함수가 미실행 되기 원함으로 bool타입의 함수로 작성후 return 값은 false
+
+```c#
+[HarmonyPatch(typeof(BiomeWorker_Desert))]
+[HarmonyPatch("GetScore")]
+[HarmonyPatch(new Type[] { typeof(Tile) })]
+internal class DesertBiome_Patch
+{
+    static bool Prefix(float __return,Tile tile)
+    {
+        if ((tile.elevation>600)||(tile.elevation < 0))//해발고도 600초과 0미만
+        {
+            __return= - 100f;
+            return false;
+        }
+        if (tile.temperature <35 )//강수량이 600이상이면 0점
+        {
+            __return= 0f;
+            return false;
+        }
+        __return = tile.temperature + 0.0001f; //온도+0.0001점을 반환
+        return false;//false임으로 기본 함수는 미실행됨.
+    }
+}
+```
 
 
 
