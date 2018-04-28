@@ -162,30 +162,60 @@ internal class DesertBiome_Patch
 		// Code size 52 (0x34)
 		.maxstack 8
 
-		IL_0000: ldarg.1
-		IL_0001: callvirt instance bool RimWorld.Planet.Tile::get_WaterCovered()
-		IL_0006: brfalse IL_0011
+		IL_0000: ldarg.1  //첫번째 인수를 계산 스택에 적재
+		IL_0001: callvirt instance bool RimWorld.Planet.Tile::get_WaterCovered()//waterCovered값을 계산스택으로 푸쉬
+		IL_0006: brfalse IL_0011//결과값이 flase면 IL_0011로 이동
 
-		IL_000b: ldc.r4 -100
-		IL_0010: ret
+		IL_000b: ldc.r4 -100 //계산스택에 -100을 float형태로 푸쉬
+		IL_0010: ret//현 매서드 제어를 반환하고 해당 메서드를 호출한 메서드의 계산스택으로 결과값 푸쉬
 
-		IL_0011: ldarg.1
-		IL_0012: ldfld float32 RimWorld.Planet.Tile::rainfall
-		IL_0017: ldc.r4 600
-		IL_001c: blt.un IL_0027
+		IL_0011: ldarg.1//첫번째 인수를 계산 스택에 적재
+		IL_0012: ldfld float32 RimWorld.Planet.Tile::rainfall //계산 스택에 tile.rainfall 값을 가져옴
+		IL_0017: ldc.r4 600 //다음 계산 스택에 600f푸쉬
+		IL_001c: blt.un IL_0027 //계산스택의 첫번째값과 두번째값을 비교후 false일경우 IL_0027로 이동
 
-		IL_0021: ldc.r4 0.0
-		IL_0026: ret
+		IL_0021: ldc.r4 0.0 // 계산 스택에 0.0f값을 푸쉬
+		IL_0026: ret//현 매서드 제어를 반환하고 해당 메서드를 호출한 메서드의 계산스택으로 결과값 푸쉬
 
-		IL_0027: ldarg.1
-		IL_0028: ldfld float32 RimWorld.Planet.Tile::temperature
-		IL_002d: ldc.r4 0.0001
-		IL_0032: add
-		IL_0033: ret
+		IL_0027: ldarg.1//첫번째 인수를 계산 스택에 적재
+		IL_0028: ldfld float32 RimWorld.Planet.Tile::temperature//tile.temperature값을 가져옴
+		IL_002d: ldc.r4 0.0001//계산 스택에 0.0001f푸쉬
+		IL_0032: add//계산 스택 상위 두값을 합산 후 계산스택에 푸쉬
+		IL_0033: ret//현 매서드 제어를 반환하고 해당 메서드를 호출한 메서드의 계산스택으로 결과값 푸쉬
 	} // end of method BiomeWorker_Desert::GetScore
 
 } // end of class RimWorld.BiomeWorker_Desert
 ```
+장황하게 어셈블리어로 작성되었지만 단순하게 요약하면 다음과 같습니다.
+* 매 If문 분기마다 스택메모리에 비교검사할 값들을 적재하고 비교검사후 건너뜀
+* ret 명령어를 통해 현재함수를 종료하고 최상위에 적재된 결과값을 해당 `GetScore`함수를 불러온 다른함수 스택최상위에 적재.
+
+따라서 TransPiler는 IL_0000부터 IL_0033의 16개의 명령어 집합으로 이루어져 있습니다.  
+이것을 전부 지우고 새로운 명령어 집합을 넣으셔도 되고 부분적으로 명령어 분기를 새로 만들어 주셔도 됩니다.  
+
+여기서는 강수량이 300이하면 100을 리턴하도록 변경할 것입니다.
+```c#
+        if (tile.rainfall <= 600f)//강수량이 300이하면
+        {
+            return 100f;
+        }
+```
+```c#
+[HarmonyPatch(typeof(BiomeWorker_Desert))]
+[HarmonyPatch("GetScore")]
+[HarmonyPatch(new Type[] { typeof(Tile) })]
+internal class DesertBiome_Patch
+{
+    static IEnumerable<CodeInstruction> Transpiler(MethodBase original, IEnumerable<CodeInstruction> instructions)
+    {
+        bool isFoundMethodInstruction = false;
+        List<CodeInstruction> codes = new List<CodeInstruction>(instructions)
+        for( int i = 0; i<codes.Count; i++ )
+ 
+    }
+}
+```
+
 
 
 
