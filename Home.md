@@ -22,7 +22,7 @@ _저도 아직은 안써봤습니다._
 
 ### [Harmony [상급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
 하모니 라이브러리를 통해 기존의 림월드 라이브러리나 타인의 모드에 접근,제어하는 방법을 알아가는 과정입니다.  
-`C#`과 C# 어셈블리 언어인 `IL`에 대한 충분한 이해가 요구됩니다.  
+`C#`과 중간 코드인 `IL`에 대한 충분한 이해가 요구됩니다.  
 
 ### [링크 모음](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC)
 모드를 만드는데 참고되는 링크들 입니다.  
