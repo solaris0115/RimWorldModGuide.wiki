@@ -14,3 +14,7 @@
   * [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
   * [부트스트래핑](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Bootstrapping)
   * [패치](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Patch)
+  * [대상함수 지정](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%8C%80%EC%83%81-%ED%95%A8%EC%88%98-%EC%A7%80%EC%A0%95)
+  * [실행 흐름](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/실행-흐름)
+  * [선행 속성](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%84%A0%ED%96%89-%EC%86%8D%EC%84%B1)
+  * [유틸리티](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0)
