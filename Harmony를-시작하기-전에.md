@@ -70,7 +70,7 @@ using System;
 namespace Solaris
 {
     [StaticConstructorOnStartup]
-    internal static class Starter
+    internal static class Solaris
     {
         static readonly Type patchType = typeof(Solaris);
 
