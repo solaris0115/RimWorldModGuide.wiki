@@ -7,7 +7,7 @@
 ***
 ### 모드 만들기 [초급]
 모드제작에 입문하시기전 어떤 과정을 통해 모드가 만들어지는지 알아보는 과정입니다.  
-림월드 정품과 컴퓨터시설 그리고 `연구 4Lv`, '제작 3Lv`이상의 기술이 필요합니다.
+림월드 정품과 컴퓨터시설 그리고 `연구 4Lv`, `제작 3Lv`이상의 기술이 필요합니다.
   * [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
   * [Modding 시작하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Modding-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
   * [XML 정의하기](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/XML-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)  
