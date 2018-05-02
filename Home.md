@@ -18,6 +18,9 @@
   * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
 ### [림월드 기본 라이브러리](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%A6%BC%EC%9B%94%EB%93%9C-%EA%B8%B0%EB%B3%B8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
 
+### [림월드 폴더 구조](http://rimworldwiki.com/wiki/Modding_Tutorials/Mod_folder_structure)
+
+
 ### [Hugslib [중급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Hugslib)
 _저도 아직은 안써봤습니다._
 
