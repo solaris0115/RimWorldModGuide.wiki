@@ -20,6 +20,8 @@
 
 ### [림월드 폴더 구조](http://rimworldwiki.com/wiki/Modding_Tutorials/Mod_folder_structure)
 
+### [CombatExtended](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CombatExtended)
+_써보는 중._
 
 ### [Hugslib [중급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Hugslib)
 _써보는 중._
