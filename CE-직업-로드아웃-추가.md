@@ -60,6 +60,9 @@
 ```
 로드아웃을 위한 CE 데이터는 LoadoutPropertiesExtension을 통해 추가됩니다. 모든 파라메터는 선택적이지만 `primaryMagazineCount`이 지정되지 않으면 탄약이 없는 폰이 나갈 수 있습니다.
 
+**xpath**: CE 패치를 할 기존의 로드아웃 위치입니다. def폴더가 기본적으로 연결되어있어 `/폴더명/파일명/[defName="MercenaryHeavy"]`과 같이 지정하면 됩니다.  
+
+**Class="CombatExtended.LoadoutPropertiesExtension"**: CE 패치에 사용할 로드아웃 클래스입니다.  
 
 **primaryMagazineCount**: 주무기에 대한 탄약의 양을 정합니다. CE무기는 생성시 장전되있지 않습니다. 다음 주무기의 사용가능한 탄들 중 랜덤으로 하나를 고르게 되고 이후 이것을 장전한 뒤 해당 수치만큼의 여분탄창을 만들어냅니다.[탄창 5개면 재장전완료후 여분탄창 5개를 만듭니다.]  
 
