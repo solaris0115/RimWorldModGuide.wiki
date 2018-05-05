@@ -1,1 +1,2 @@
+다음: [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CE-%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)
 [영문 링크](https://github.com/NoImageAvailable/CombatExtended/wiki)
