@@ -20,4 +20,4 @@
   * [유틸리티](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0)
 * CombatExtended
   *  [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CombatExtended)
-  *  [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CE-%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)
+  *  [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)
