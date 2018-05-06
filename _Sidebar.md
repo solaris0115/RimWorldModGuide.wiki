@@ -19,5 +19,6 @@
   * [선행 속성](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%84%A0%ED%96%89-%EC%86%8D%EC%84%B1)
   * [유틸리티](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0)
 * CombatExtended
-  *  [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CombatExtended)
-  *  [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)
+  * [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CombatExtended)
+  * [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)
+  * [탄환 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%ED%83%84%ED%99%98-%EC%B6%94%EA%B0%80)
