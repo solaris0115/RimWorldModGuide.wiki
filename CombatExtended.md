@@ -1,2 +1,5 @@
-다음: [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)  
+**CombatExtended**모드는 림월드의 전투시스템을 보다 현실적으로 확장시켜주는 모드입니다. 실제 총의 조정간, 탄퍼짐, 조준 방법등 다양한 것들이 추가됩니다. 또한 탄을 사용하게 되어 탄을 만들고 항상 소지하고 있어야 합니다.  
+
+
+
 [영문 링크](https://github.com/NoImageAvailable/CombatExtended/wiki)
