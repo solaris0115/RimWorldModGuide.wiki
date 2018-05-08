@@ -1,14 +1,14 @@
-CE는 두 가지 새로운 패치 작업을 추가하여 호환성 패치를 쉽게 만들 수 있습니다.
+CE는 새로운 두 가지 패치 작업을 지원하여 호환성 패치를 보다 쉽게 해줍니다.  
 
 ### PatchOperationFindMod
 ```xml
-< Operation  Class = " CombatExtended.PatchOperationFindMod " > 
-  < modName > YourModNameHere </ modName > 
-</ Operation >
+<Operation Class="CombatExtended.PatchOperationFindMod">
+  <modName>YourModNameHere</modName>
+</Operation>
 ```
-이 조작은, 지정된 mod가 현재로드되고있는 경우에 성공을보고합니다. 의도 된 사용은 PatchOperationSequence를 사용하여 첫 번째 작업을 수행 한 다음 모든 호환성 패치를 수행하는 것입니다.
+패치하려는 모드가 로드되어 있다면 성공을 출력합니다. 첫 작업으로 `PatchOperationSequence`가 실행된 뒤 해당 패치작업을 합니다.  
 
-modName : About.xml에 정의 된대로 mod의 이름
+**modName**: About.xml에 정의된 모드의 이름을 적어 넣습니다.
 
 ### PatchOperationMakeGunCECompatible
 ```xml
@@ -23,25 +23,23 @@ modName : About.xml에 정의 된대로 mod의 이름
     <researchPrerequisite></researchPrerequisite>
   </Operation>
 ```
+해당 작업은 자주 쓰이는 기능중 하나로 CE호환성을 부여할 때 해주는 보다 빠르게 해줍니다.  
 
-이 작업은 자주 사용하는 기능을 하나의 작업으로 결합하여 CE 호환성을 위해 총을 패치 할 때 복사 붙여 넣기를 줄이는 것을 의미합니다.
+**defName**: 패치할 개체에 대한 defName입니다. 기본 권총에 패치를 하고 싶다면 기본 권총의 defName인 `Gun_Pistol`을 적으시면 됩니다.  
 
-defName : 총의 defName. 즉, Gun_Pistol을 사용할 바닐라 권총을 패치하십시오.
+**statBases**: 해당 개체의 `statBases`입니다. 여기에 지정된 것들이 기존 정의의 `statBases`에 추가됩니다. 해당 개체에 이미 값이 존재한다면 새로운 값으로 교체됩니다. 해당 정의에 `statBases`가 없다면 자동으로 추가합니다.  
 
-statBases : 총의 statBases입니다. 여기에 지정한 모든 통계는 총의 def에 추가됩니다. 총에 이미 특정 값이 정의되어 있으면 새로운 값으로 대체합니다. 그러면 AccuracyTouch / Short / 등도 자동으로 제거됩니다. CE에 의해 사용되지 않기 때문에 통계. def에 statBases 노드가 없으면 자동으로 추가됩니다.
+**costList**: 기존의 `costList`를 대체하게 됩니다. 해당 정의에 있는 모든 재료를 제거하고 지정된 재료만 남겨둡니다. 정의에 `costList`가 없는 경우 자동으로 추가합니다.  
 
-costList : 이 값을 지정하면 총의 costList가이 값으로 대체됩니다. 이것은 def의 비용리스트에있는 모든 성분을 제거하고 PatchOperation에 지정된 것만 남겨 둡니다. def에 costList 노드가 없으면 추가됩니다.
+**Properties**: 자동적으로 기본 `ranged verbs`를 제거하고 지정된 `verb`로 교체합니다. **절대 Verb_MeleeAttack를 추가 하지 맙시다.**   
 
-속성 : 자동으로 총의 바닐라 원동사를 모두 제거하고 여기에 지정된 동사로 바꿉니다. Verb_MeleeAttack에 영향을주지 않습니다.
+**AmmoUser**: `CompProperties`에 `CompAmmoUser`를 추가합니다. <AmmoUser/> 사용할경우 기본 값으로 설정됩니다. `CompAmmoUser`항목을 작성하지 않을 것이라면 해당 태그를 삭제하시기 바랍니다. 만약 정의에 `comps`가 없다면 `comps`를 자동적으로 추가할 것입니다.  
 
-AmmoUser : 주어진 CompProperties가있는 CompAmmoUser를 def에 추가합니다. 사용 <AmmoUser />하면 기본 설정으로 광고가 작성됩니다. 총에 CompAmmoUser를 설치하지 않으려면이 항목을 패치에서 제거하십시오. def에 comps 노드가 없으면 추가됩니다.
+**FireModes**: `AmmoUser`와 비슷합니다. [참고](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%ED%98%B8%ED%99%98-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%B4%9D-%EC%B6%94%EA%B0%80#cmopfiremodes)  
 
-FireModes : AmmoUser와 동일하지만 CompFireMode의 경우.
+**weaponTags**: 총에 태그를 추가시킵니다. 기존 태크는 유지됩니다. [참고](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%ED%98%B8%ED%99%98-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%B4%9D-%EC%B6%94%EA%B0%80#weapontags)  
 
-weaponTags : 이것은 나열된 태그를 총의 def에 추가합니다. 총 def가 weaponTags 노드를 가지고 있지 않다면, 그것을 추가 할 것입니다. 기존 태그에는 영향을주지 않습니다.
-
-researchPrerequisite : 이것이 지정되면 recipeMaker의 연구 전제 조건을 무시합니다. WWII 이후 시대의 총기류의 경우 전제 조건은 CE_AdvancedFirearms 여야하며, 총에 자체 전제 조건 (예 : 충전 샷)이 있거나 건설이 매우 간단하지 않은 경우 (예 : 현대 리볼버).
-
+**researchPrerequisite**: 제작시 필요한 연구조건을 덮어씌웁니다. 세계 2차 대전 이후의 총들의 선행 연구 조건은 `CE_AdvancedFirearms`로 하면 됩니다. ( 진짜 간단한 구조의 총이 아니라면 - ex: 현대식 리볼버 )  
 
 ### 예제
 
