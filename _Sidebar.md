@@ -23,3 +23,4 @@
   * [로드아웃 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%A7%81%EC%97%85-%EB%A1%9C%EB%93%9C%EC%95%84%EC%9B%83-%EC%B6%94%EA%B0%80)
   * [탄환 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%ED%83%84%ED%99%98-%EC%B6%94%EA%B0%80)
   * [호환 가능한 총 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%ED%98%B8%ED%99%98-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%B4%9D-%EC%B6%94%EA%B0%80)
+  * [xpath 패치](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/xpath-%ED%8C%A8%EC%B9%98)
