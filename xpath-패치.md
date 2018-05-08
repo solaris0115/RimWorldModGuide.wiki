@@ -42,98 +42,102 @@ CE는 새로운 두 가지 패치 작업을 지원하여 호환성 패치를 보
 **researchPrerequisite**: 제작시 필요한 연구조건을 덮어씌웁니다. 세계 2차 대전 이후의 총들의 선행 연구 조건은 `CE_AdvancedFirearms`로 하면 됩니다. ( 진짜 간단한 구조의 총이 아니라면 - ex: 현대식 리볼버 )  
 
 ### 예제
-
-High Caliber mod에 대한 가상의 호환성 패치를 사용하여 패치의 모양을 보여주는 예제입니다 :
+대구경 총탄 모드에 대한 가상 호환성 패치
+가상의 모드인 High Caliber mod를 예로들어 호환성 패치에 대한 형태를 보여 드리겠습니다.  
 ```xml
-<? <xml version = " 1.0 " encoding = " utf-8 " >> 
-< Patch > 
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
 
-  < Operation  Class = " PatchOperationSequence " > 
-    < 성공 > 항상 </ 성공 > 
-    < operations > 
-      < li  Class = " CombatExtended.PatchOperationFindMod " > 
-        < modName > 높은 구경 측정기 </ modName >> <! - FN 다섯 - 일곱 -> 
-      < 리 클래스 = " CombatExtended.PatchOperationMakeGunCECompatible " > 
-        < defName > Gun_Fiveseven_HC </ defName > 
-        < statBases > 
-          < 미사 > 0.61 </ 질량 > 
-          < RangedWeapon_Cooldown > 0.37 </ RangedWeapon_Cooldown > 
-          < 시야 효율 > 0.35 </ 시력 효율 > 
-          < ShotSpread > 0.17 </ ShotSpread >
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="CombatExtended.PatchOperationFindMod">
+        <modName>High Caliber</modName>
+      </li>
 
-       
-          < SourFactor > 0.9 </ SwayFactor > 
-          < Bulk > 2.08 </ Bulk > 
-          < WorkToMake > 5000 </ WorkToMake > 
-        </ statBases > 
-        < costList > 
-          < Steel > 25 </ Steel > 
-          < Component > 2 </ Component > 
-        </ costList > 
-        < Properties > 
-          < verbClass > CombatExtended.Verb_ShootCE </ verbClass >
-          < hasStandardCommand > 진정한 </ hasStandardCommand > 
-          < projectileDef > Bullet_FN57x28mm_FMJ </ projectileDef > 
-          < warmupTime > 0.6 </ warmupTime > 
-          < 범위 > 12 </ 범위 > 
-          < soundCast > ShotFiveseven </ soundCast > 
-          < soundCastTail > GunTail_Light </ soundCastTail > 
-          < muzzleFlashScale > 9 </ muzzleFlashScale > 
-        </ 등록 정보 >
-        < AmmoUser > 
-          < magazineSize > 20 </ magazineSize > 
-          < reloadTime > 4 </ reloadTime > 
-          < ammoSet > AmmoSet_FN57x28mm </ ammoSet > 
-        </ AmmoUser > 
-        < FireModes /> 
-        < weaponTags > 
-          < 리 > CE_Sidearm </ 리 > 
-          < 리 > CE_AI_Pistol </ li > 
-          < li >CE_OneHandedWeapon </ li >
-        </ weaponTags > 
-        </ researchPrerequisite > CE_AdvancedFirearms </ researchPrerequisite > 
-      </ 리 > <! - SVU -> 
-      < 리 클래스 = " CombatExtended.PatchOperationMakeGunCECompatible " > 
-        < defName > Gun_DragunovSVU_HC </ defName > 
-        < statBases > 
-          < 미사 > 4.20 </ Mass > 
-          < RangedWeapon_Cooldown > 0.37 </ RangedWeapon_Coldown
+      <!-- FN Five-Seven -->
+      <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>Gun_Fiveseven_HC</defName>
+        <statBases>
+          <Mass>0.61</Mass>
+          <RangedWeapon_Cooldown>0.37</RangedWeapon_Cooldown>
+          <SightsEfficiency>0.35</SightsEfficiency>
+          <ShotSpread>0.17</ShotSpread>
+          <SwayFactor>0.9</SwayFactor>
+          <Bulk>2.08</Bulk>
+          <WorkToMake>5000</WorkToMake>
+        </statBases>
+        <costList>
+          <Steel>25</Steel>
+          <Component>2</Component>
+        </costList>
+        <Properties>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <projectileDef>Bullet_FN57x28mm_FMJ</projectileDef>
+          <warmupTime>0.6</warmupTime>
+          <range>12</range>
+          <soundCast>ShotFiveseven</soundCast>
+          <soundCastTail>GunTail_Light</soundCastTail>
+          <muzzleFlashScale>9</muzzleFlashScale>
+        </Properties>
+        <AmmoUser>
+          <magazineSize>20</magazineSize>
+          <reloadTime>4</reloadTime>
+          <ammoSet>AmmoSet_FN57x28mm</ammoSet>
+        </AmmoUser>
+        <FireModes />
+        <weaponTags>
+          <li>CE_Sidearm</li>
+          <li>CE_AI_Pistol</li>
+          <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+        </researchPrerequisite>CE_AdvancedFirearms</researchPrerequisite>
+      </li>
 
-       > 
-          < SightFfficor > 1.24 </ SightEfficiency > 
-          < ShotSpread > 0.06 </ ShotSpread > 
-          < SwayFactor > 1.33 </ SwayFactor > 
-          < Bulk > 8.7 </ Bulk > 
-          < WorkToMake > 18000 </ WorkToMake > 
-        </ statbase > 
-        < costList > 
-          < Steel > 60 </ Steel > 
-          < 성분 > 3 </ 구성 요소 >
-        </ costList > 
-        < 속성 > 
-          < verbClass > CombatExtended.Verb_ShootCE </ verbClass > 
-          < hasStandardCommand > 진정한 </ hasStandardCommand > 
-          < projectileDef > Bullet_762x54mmR_FMJ </ projectileDef > 
-          < warmupTime > 1.5 </ warmupTime > 
-          < 범위 > 75 </ 범위 > 
-          < soundCast > ShotSVU </ soundCast > 
-        </ 등록 정보 >
-        < AmmoUser > 
-          < magazineSize > 10 </ magazineSize > 
-          < reloadTime > 4.5 </ reloadTime > 
-          < ammoSet > AmmoSet_762x54mmR </ ammoSet > 
-        </ AmmoUser > 
-        < FireModes > 
-          < aiAimMode > AimedShot </ aiAimMode > 
-        </ FireModes > 
-        < weaponTags > 
-          < li > CE_AI_Rifle </ li >
-        </weaponTags > 
-        </ researchPrerequisite > CE_AdvancedFirearms </ researchPrerequisite > 
-      </ li > <! - etc .. > 
-    </ operations > 
-  </ Operation > 
-</ Patch >
+      <!-- SVU -->
+      <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>Gun_DragunovSVU_HC</defName>
+        <statBases>
+          <Mass>4.20</Mass>
+          <RangedWeapon_Cooldown>0.37</RangedWeapon_Cooldown>
+          <SightsEfficiency>1.24</SightsEfficiency>
+          <ShotSpread>0.06</ShotSpread>
+          <SwayFactor>1.33</SwayFactor>
+          <Bulk>8.7</Bulk>
+          <WorkToMake>18000</WorkToMake>
+        </statBases>
+        <costList>
+          <Steel>60</Steel>
+          <Component>3</Component>
+        </costList>
+        <Properties>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <projectileDef>Bullet_762x54mmR_FMJ</projectileDef>
+          <warmupTime>1.5</warmupTime>
+          <range>75</range>
+          <soundCast>ShotSVU</soundCast>
+        </Properties>
+        <AmmoUser>
+          <magazineSize>10</magazineSize>
+          <reloadTime>4.5</reloadTime>
+          <ammoSet>AmmoSet_762x54mmR</ammoSet>
+        </AmmoUser>
+        <FireModes>
+          <aiAimMode>AimedShot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+          <li>CE_AI_Rifle</li>
+        </weaponTags>
+        </researchPrerequisite>CE_AdvancedFirearms</researchPrerequisite>
+      </li>
+
+      <!-- etc.. -->
+    </operations>
+  </Operation>
+
+</Patch>
 ```
 
 
