@@ -3,12 +3,11 @@
 다음과 같은 개체에 대해 확장된 기능을 제공합니다.  
 
 * 확장된 전투 시스템
-* 장비
-* 무기
-* 탄약
-* AI용 직업
+* 개체 정의 추가 ( CE용 스탯 )
+* AI용 로드아웃
 * 사용자 정의 종족
 * 호환성 패치
 * 밸런싱
+
 
 [영문 링크](https://github.com/NoImageAvailable/CombatExtended/wiki)
