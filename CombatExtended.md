@@ -10,4 +10,8 @@
 * 밸런싱
 
 
+[스탯 밸런싱 관련 시트](https://github.com/NoImageAvailable/CombatExtended/wiki/Stat-&-Balance-sheets)
+위 링크에서 현실의 개체 정보를 입력하면 게임내 밸런싱된 데이터로 출력해줍니다.  
+
+
 [영문 링크](https://github.com/NoImageAvailable/CombatExtended/wiki)
