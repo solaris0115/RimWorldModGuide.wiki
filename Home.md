@@ -18,15 +18,7 @@
   * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
 ### [림월드 기본 라이브러리](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%A6%BC%EC%9B%94%EB%93%9C-%EA%B8%B0%EB%B3%B8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
 
-### [림월드 모드 폴더 구조](http://rimworldwiki.com/wiki/Modding_Tutorials/Mod_folder_structure)
-
 ### [CombatExtended](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CombatExtended)
-
-### [Hugslib [중급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Hugslib)
-_써보는 중._
-
-### [JecsTools [중급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/JecsTools)
-_써보는 중._
 
 ### [Harmony [상급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
 하모니 라이브러리를 통해 기존의 림월드 라이브러리나 타인의 모드에 접근,제어하는 방법을 알아가는 과정입니다.  
