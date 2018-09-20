@@ -193,7 +193,7 @@ internal class DesertBiome_Patch
 따라서 TransPiler는 IL_0000부터 IL_0033의 16개의 명령어 집합으로 이루어져 있습니다.  
 이것을 전부 지우고 새로운 명령어 집합을 넣으셔도 되고 부분적으로 명령어 분기를 새로 만들어 주셔도 됩니다.  
 
-이제 아래의 기존 함수를 IL을 이용해 바다고 뭐고 모조리 사막이 나오도록 바꿔보겠습니다.
+이제 아래의 기존 함수를 IL을 이용해 모든 지형이 사막이 되도록 바꿔보겠습니다.
 ```c#
 [HarmonyPatch(typeof(BiomeWorker_Desert))]
 [HarmonyPatch("GetScore")]
