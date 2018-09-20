@@ -72,8 +72,6 @@ namespace Solaris
     [StaticConstructorOnStartup]
     internal static class Solaris
     {
-        static readonly Type patchType = typeof(Solaris);
-
         static Solaris()
         {
             HarmonyInstance harmonyInstance = HarmonyInstance.Create("com.Solaris.rimworld.mod");
