@@ -11,7 +11,7 @@
   * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
   * [마무리](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%A7%88%EB%AC%B4%EB%A6%AC)
 * PatchOperation
-  * [기본](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation-%EA%B8%B0%EB%B3%B8)
+  * [기본](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation)
   * [패치 종류](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation%EC%9D%98-%EC%A2%85%EB%A5%98)
   * [Add](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAdd)
   * [Insert](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationInsert)
