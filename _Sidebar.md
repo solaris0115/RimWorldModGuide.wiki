@@ -13,18 +13,18 @@
 * PatchOperation
   * [기본](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation-%EA%B8%B0%EB%B3%B8)
   * [패치 종류](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation%EC%9D%98-%EC%A2%85%EB%A5%98)
-  * [PatchOperationAdd](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAdd)
-  * [PatchOperationInsert](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationInsert)
-  * [PatchOperationRemove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationRemove)
-  * [PatchOperationReplace](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationReplace)
+  * [Add](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAdd)
+  * [Insert](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationInsert)
+  * [Remove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationRemove)
+  * [Replace](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationReplace)
   
-  * [PatchOperationAttributeAdd](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeAdd)
-  * [PatchOperationAttributeSet](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeSet)
-  * [PatchOperationAttributeRemove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeRemove)
+  * [AttributeAdd](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeAdd)
+  * [AttributeSet](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeSet)
+  * [AttributeRemove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeRemove)
    
-  * [PatchOperationRemove]()
-  * [PatchOperationRemove]()
-  * [PatchOperationRemove]()
+  * [Remove]()
+  * [Remove]()
+  * [Remove]()
 
 * Harmony
   * [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
