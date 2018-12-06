@@ -4,6 +4,8 @@
 
 */ExampleDef[defName="Example"]/exampleNode과 같이 지정되면 exampleNode태그를 지우고 Value사이의 값으로 완전히 교체합니다.  
 
+
+## 예시 1
 ```xml
 <ExampleDef>
     <defName>Example</defName>
@@ -25,6 +27,35 @@
     <anotherExample>An alternate node</anotherExample>
     <exampleList />
 </ExampleDef>
+```
+## 예시2
+```xml
+만약 술통이 존재한다면 술통의 그래픽정보(스킨)을 교체하는 명령을 수행합니다. 
+	<Operation Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations>
+			<li Class="PatchOperationTest">
+				<xpath>Defs/ThingDef[defName = "FermentingBarrel"]</xpath>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>*/ThingDef[defName="FermentingBarrel"]/graphicData</xpath>
+				<value>
+					<graphicData>
+						<texPath>Things/Building/Furniture/RGK_orcB</texPath>
+						<graphicClass>Graphic_Multi</graphicClass>
+						<shaderType>CutoutComplex</shaderType>
+						<damageData>
+							<rect>(0.05,0.1,0.9,0.9)</rect>
+						</damageData>
+						<shadowData>
+							<volume>(0.75, 0.35, 0.33)</volume>
+						</shadowData>
+						<drawSize>(2,2)</drawSize>
+					</graphicData>
+				</value>
+			</li>
+		</operations>
+	</Operation>
 ```
 
 ## 주의사항
