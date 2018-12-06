@@ -20,9 +20,9 @@
   * [AttributeAdd](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeAdd)
   * [AttributeSet](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeSet)
   * [AttributeRemove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeRemove)
-  * [PatchOperationSequence](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationSequence)
-  * [PatchOperationTest](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationTest)
-  * [PatchOperationFindMod](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationFindMod)
+  * [Sequence](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationSequence)
+  * [Test](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationTest)
+  * [FindMod](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationFindMod)
 
 * Harmony
   * [시작하기 전에](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
