@@ -1,5 +1,7 @@
 # PatchOperationInsert
-데이터를 추가하는 작업입니다. 지정된 경로에 Value의 내용을 추가합니다. 
+데이터를 추가하는 작업입니다.   
+지정된 경로 바로 다음에 삽입합니다.  
+기본적으로 Add와 원리는 같습니다.  
 ```xml
 <ExampleDef>
 	<defName>Example</defName>
