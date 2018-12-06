@@ -1,7 +1,7 @@
 # PatchOperationReplace
-대상의 값을 수정합니다.  
+대상의 값을 수정합니다.  경로로 지정된 말단 노드를 통째로 교체합니다.  
 주로 다른 모드의 스킨을 변경하거나 데이터를 교체할때 쓰입니다.  
-경로로 지정된 말단 노드를 통째로 교체합니다.  
+
 */ExampleDef[defName="Example"]/exampleNode과 같이 지정되면 exampleNode태그를 지우고 Value사이의 값으로 완전히 교체합니다.  
 
 ```xml
