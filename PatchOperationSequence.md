@@ -31,10 +31,10 @@
 
 **PatchOperationTest**와 **PatchOperationAdd**
 
-PatchOperationTest에서 xpath(경로)상의 노드가 존재하는지 확인 후 존재하지 않는다면 false를 반환하게 됩니다.  
-이때 PatchOperationTest의 success는 Invert값으로 실제 DiningChair정의에 `<costList>`노드가 존재하지 않으니  
-false에 대한 Invert(반전)값인 true가 되고 따라서 아래의 PatchOperationAdd명령이 그대로 실행됩니다.  
+`PatchOperationTest`에서 `xpath`(경로)상의 노드가 존재하는지 확인 후 존재하지 않는다면 `false`를 반환하게 됩니다.  
+이때 `PatchOperationTest`의 `success`는 `Invert`값으로 실제 `DiningChair`정의에 `<costList>`노드가 존재하지 않으니  
+`false`에 대한 `Invert`(반전)값인 `true`가 되고 따라서 아래의 `PatchOperationAdd`명령이 그대로 실행됩니다.  
 
-물론 PatchOperationAdd명령만을 이용해 바로 추가하는 방법도 있지만  
+물론 `PatchOperationAdd`명령만을 이용해 바로 추가하는 방법도 있지만  
 위와 같이 하는 이유는 다른 모드에서 추가하거나 혹은 안정성을 위해 존재 유무를 한번 검사하고 추가를 함으로써  
 오류로부터 안전해질 수 있기 때문입니다.  
