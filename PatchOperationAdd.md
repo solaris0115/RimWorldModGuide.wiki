@@ -1,7 +1,7 @@
 # PatchOperationAdd
 데이터를 추가하는 작업입니다. 지정된 경로에 Value의 내용을 추가합니다.  
   
-예를 들어 전기 난로는 기본적으로 연료를 먹지 않습니다. 
+예를 들어 전기 난로는 기본적으로 연료를 먹지 않습니다.  
 하지만 이것이 전기와 연료 모두 필요하도록 만드려면 다음과 같이 패치 작업을 수행해야 합니다.  
 ```xml
 <ThingDef ParentName="BuildingBase">
@@ -130,7 +130,7 @@ PatchOperationAdd을 적용하기 전에 목표로 하는 데이터의 부모정
 ```xml
 <!-- baseWeapon.xml참고 -->
 <ThingDef Name="BaseGunWithQuality" Abstract="True" ParentName="BaseGun">
-	<comps>
+	<comps><!-- 이미 정의되어 있는 comps -->
 		<li>
 			<compClass>CompQuality</compClass>
 		</li>
