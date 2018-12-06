@@ -17,6 +17,22 @@
   * [모드 테스트](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%AA%A8%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
   * [번역](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EB%B2%88%EC%97%AD)
 
+### 모드 패치
+* PatchOperation
+  * [기본](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation)
+  * [패치 종류](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperation%EC%9D%98-%EC%A2%85%EB%A5%98)
+  * [Add](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAdd)
+  * [Insert](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationInsert)
+  * [Remove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationRemove)
+  * [Replace](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationReplace)
+  * [AttributeAdd](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeAdd)
+  * [AttributeSet](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeSet)
+  * [AttributeRemove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeRemove)
+  * [Sequence](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationSequence)
+  * [Test](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationTest)
+  * [FindMod](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationFindMod)
+
+
 ### [CombatExtended](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/CombatExtended)
 
 ### [Harmony [상급]](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/Harmony%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
