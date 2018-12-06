@@ -48,7 +48,7 @@ Add와 마찬가지로 부모에서 정의된 데이터를 삭제할 수 있습�
 ```
 ## 결과
 ```xml
-<ThingDef parentName="BaseWeapon">
+<ThingDef>
     <exampleNode>Some text</exampleNode>
     <defName>Example</defName>
     <label>HAHA</label>
