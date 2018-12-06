@@ -42,7 +42,7 @@ True, Projectile, Normal, Bullet, 0.4, (1,5)처럼 노드사이, 애트리뷰트
 </Patch>
 ```
 *는 모든 대상을 확인하고자 할때 사용합니다.  
-만약 */*[defName="abc"] 라고 경로를 지정하면 어떤경로의/어떤정의던 defName이 abc인 대상을 찾습니다.  
+만약 `*/*[defName="abc"]` 라고 경로를 지정하면 어떤경로의/어떤정의던 defName이 abc인 대상을 찾습니다.  
 
 [~~~]사이의 내용은 대상을 검색하고자 할때 아래 노드의 정보로 검색해 사용합니다.  
 만약 */ThingDef[thingClass="Building"]이라고 한다면 thingClass를 빌딩으로 갖는 모든 건설형 정의파일이 패치의 대상이 됩니다.   
