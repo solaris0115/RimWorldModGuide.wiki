@@ -29,7 +29,7 @@
 위 예제에서는 DiningChair의 고정 재료인 <costList>노드의 존재 유무를 확인 후 없다면 아래의 패치작업을 실행하는 명령입니다.  
 먼저 PatchOperationSequence의 operations에는 2개의 명령이 존재합니다.  
 
-PatchOperationTest와 PatchOperationAdd
+**PatchOperationTest**와 **PatchOperationAdd**
 
 PatchOperationTest에서 xpath(경로)상의 노드가 존재하는지 확인 후 존재하지 않는다면 false를 반환하게 됩니다.  
 이때 PatchOperationTest의 success는 Invert값으로 실제 DiningChair정의에 `<costList>`노드가 존재하지 않으니  
