@@ -47,6 +47,10 @@ True, Projectile, Normal, Bullet, 0.4, (1,5)처럼 노드사이, 애트리뷰트
 [~~~]사이의 내용은 대상을 검색하고자 할때 아래 노드의 정보로 검색해 사용합니다.  
 만약 */ThingDef[thingClass="Building"]이라고 한다면 thingClass를 빌딩으로 갖는 모든 건설형 정의파일이 패치의 대상이 됩니다.   
 
+만약 복수의 정의내용을 선택하고 싶으시면 다음과 같이 작성하면 됩니다.  
+[defName="ShortBow" or defName="GreatBow" or defName="Revolver"]  
+그러면 패치내용은 단궁,대궁,리볼버 각각에 적용될 것 입니다.  
+
 만약 애트리뷰트를 검색하고 싶다면 앞에 @를 붙여주면 됩니다.  
 */ThingDef[@Name="BaseBullet"]  
 
