@@ -17,11 +17,9 @@
   * [Insert](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationInsert)
   * [Remove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationRemove)
   * [Replace](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationReplace)
-  
   * [AttributeAdd](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeAdd)
   * [AttributeSet](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeSet)
   * [AttributeRemove](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/PatchOperationAttributeRemove)
-   
   * [Remove]()
   * [Remove]()
   * [Remove]()
