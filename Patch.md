@@ -73,7 +73,7 @@ public class BiomeWorker_Desert : BiomeWorker
 }
 ```
 
-#### Prifix
+#### Prefix
 * 기존 클래스에서의 멤버변수를 사용할 필요가 없음으로 `__instance`파라메터는 제거
 * `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__return`을 포함
 * `Tile tile`의 멤버를 접근하여 조건검사를 해야함으로 포함
