@@ -25,7 +25,10 @@ About.xml은 RimWorld 게임내 모드 목록에서 정보를 표시해줍니다
     <ModMetaData>
         <name>모드 제목</name>
         <author>당신의 이름</author>
-        <targetVersion>0.18.0</targetVersion>
+	<supportedVersions>
+		<li>1.0</li>
+		<li>0.18</li>
+	</supportedVersions>
         <description>
              여기엔 당신의 모드 설명
         </description>
