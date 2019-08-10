@@ -141,7 +141,7 @@ PatchOperationAdd을 적용하기 전에 목표로 하는 데이터의 부모정
 따라서 중복 문제를 해결하기 위해서 아래와 같이 패치를 만들어야합니다.  
 ```xml
 <Operation Class="PatchOperationAdd">
-	<xpath>*/ThingDef[defName="Gun_Minigun"]</xpath>
+	<xpath>*/ThingDef[defName="Gun_Minigun"]/comps</xpath>
 	<value>
 		<li Class="CompProperties_Explosive">
 			<explosiveRadius>2.66</explosiveRadius>
