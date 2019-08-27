@@ -39,3 +39,13 @@
   * [원거리 무기 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%ED%98%B8%ED%99%98-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%B4%9D-%EC%B6%94%EA%B0%80)
   * [사용자 지정 종족 추가](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%80%EC%A0%95-%EC%A2%85%EC%A1%B1-%ED%8C%A8%EC%B9%98)
   * [xpath 패치](https://github.com/jhjjgu0115/RimWorldModGuide/wiki/xpath-%ED%8C%A8%EC%B9%98)
+
+* Alien Race Framework
+  *  [시작하기 전에]
+  *  [종족 추가]
+  *  [종족 추가]
+  *  [종족 추가]
+  *  [종족 추가]
+
+  *  [세력 추가]
+  *  []
