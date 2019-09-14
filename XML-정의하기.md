@@ -138,7 +138,7 @@
 ```xml
     <!--==========================총알==========================-->
     <ThingDef ParentName="BaseBullet">
-        <defName>PlaugeGun_Bullet</defName>
+        <defName>PlagueGun_Bullet</defName>
         <label>plagueGun bullet</label>
         <graphicData>
             <texPath>Things/Projectile/Bullet_Small</texPath>
