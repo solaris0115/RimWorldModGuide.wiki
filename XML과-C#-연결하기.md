@@ -13,12 +13,12 @@ XML이 아이템에 대한 정보를 다룬다면 C#에서는 기능과 그 원�
 아래는 바로 이전문서에서 작업한 역병탄환 입니다.  
 ```xml
     <ThingDef ParentName="BaseBullet">
-        <defName>PlaugeGun_Bullet</defName>
+        <defName>PlagueGun_Bullet</defName>
 ```
 이제 이 역병탄환에 코딩할 역병총알 클래스를 연결해줍니다.  
 ```xml
     <ThingDef Class="Plague.ThingDef_PlagueBullet" ParentName="BaseBullet">
-        <defName>PlaugeGun_Bullet</defName>
+        <defName>PlagueGun_Bullet</defName>
 ```
 클래스 이름이나 Namespace와 같이 작명에 대한 여러가지 규칙이 있지만 이는 다른 문서에서 다루도록 하겠습니다.  
 위와 같이 작성을 마치셨다면 아래와 같이 코드 몇 줄을 더 추가해줍니다.  
