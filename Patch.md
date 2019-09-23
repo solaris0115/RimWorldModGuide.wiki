@@ -75,7 +75,7 @@ public class BiomeWorker_Desert : BiomeWorker
 
 #### Prefix
 * 기존 클래스에서의 멤버변수를 사용할 필요가 없음으로 `__instance`파라메터는 제거
-* `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__return`을 포함
+* `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__result`을 포함
 * `Tile tile`의 멤버를 접근하여 조건검사를 해야함으로 포함
 * 기존 함수가 미실행 되기 원함으로 bool타입의 함수로 작성후 return 값은 false
 
@@ -85,26 +85,26 @@ public class BiomeWorker_Desert : BiomeWorker
 [HarmonyPatch(new Type[] { typeof(Tile) })]
 internal class DesertBiome_Patch
 {
-    static bool Prefix(float __return,Tile tile)
+    static bool Prefix(float __result,Tile tile)
     {
         if ((tile.elevation>600)||(tile.elevation < 0))//해발고도 600초과 0미만
         {
-            __return= - 100f;
+            __result= - 100f;
             return false;
         }
         if (tile.temperature <35 )//강수량이 600이상이면 0점
         {
-            __return= 0f;
+            __result= 0f;
             return false;
         }
-        __return = tile.temperature + 0.0001f; //온도+0.0001점을 반환
+        __result= tile.temperature + 0.0001f; //온도+0.0001점을 반환
         return false;//false임으로 기본 함수는 미실행됨.
     }
 }
 ```
 #### Postfix
 * 기존 클래스에서의 멤버변수를 사용할 필요가 없음으로 `__instance`파라메터는 제거
-* `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__return`을 포함
+* `GetScore`의 반환되는 `float`타입의 점수로 바이옴이 책정됨으로 `__result`을 포함
 * `Tile tile`의 멤버를 접근하여 조건검사를 해야함으로 포함
 * 기존 함수의 반환값을 무시하고 새값을 설정해야함
 
@@ -114,18 +114,18 @@ internal class DesertBiome_Patch
 [HarmonyPatch(new Type[] { typeof(Tile) })]
 internal class DesertBiome_Patch
 {
-    static void Postfix(ref float __return,Tile tile)
+    static void Postfix(ref float __result,Tile tile)
     {
-        __return = 0;
+        __result= 0;
         if ((tile.elevation>600)||(tile.elevation < 0))//해발고도 600초과 0미만
         {
-            __return= - 100f;
+            __result= - 100f;
         }
         if (tile.temperature <35 )//강수량이 600이상이면 0점
         {
-            __return= 0f;
+            __result= 0f;
         }
-        __return = tile.temperature + 0.0001f; //온도+0.0001점을 반환
+        __result= tile.temperature + 0.0001f; //온도+0.0001점을 반환
     }
 }
 ```
