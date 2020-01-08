@@ -31,7 +31,7 @@ Prefix와 Postfix 모두 원본함수에서 사용될 파라메터와 해당 클
 * `Prefix`의 반환형은 `void` 또는 `bool` 만 가능합니다.
 * `Postfix`는 `void`형태의 반환만 가능합니다.
 * 패치할 클래스가 `static`형태가 아니라면 파라메터로 `__instance`라는 변수명을 사용하셔야 해당 인스턴스값에 액세스 할 수 있습니다. 구조체의 경우 값전달에서의 오버헤드를 피하기 위해 `ref`키워드를 통해 전달됩니다.
-* 기존 함수의 반환값에 접근하기 위해서는 `__result`를 사용 하셔야 합니다.(prefix의 경우 해당 반환값의 기본값을 갖습니다. int일경우 0,float=0.0f)
+* 기존 함수의 반환값에 접근하기 위해서는 `ref` 키워드와 `__result`를 사용 하셔야 합니다.(클래스 타입이던, 구조체던)
 * 패치 함수의 파라메터는 기존 함수의 파라메터들을 모두 선언할 필요 없습니다. (안해도 괜찮습니다.)
 * 만약 기존 함수의 파라메터에 접근하기 위해서는 패치 함수에 파라메터명과 타입을 반드시 동일하게 해주셔야 합니다.
 * 패치 함수는 파라메터를 가져올때 일반 혹은 `ref`형식을 이용할 수 있습니다.
@@ -85,7 +85,7 @@ public class BiomeWorker_Desert : BiomeWorker
 [HarmonyPatch(new Type[] { typeof(Tile) })]
 internal class DesertBiome_Patch
 {
-    static bool Prefix(float __result,Tile tile)
+    static bool Prefix(ref float __result,Tile tile)
     {
         if ((tile.elevation>600)||(tile.elevation < 0))//해발고도 600초과 0미만
         {
@@ -130,7 +130,7 @@ internal class DesertBiome_Patch
 }
 ```
 #### TransPiler
-아무래도 제일 어려운 것 같습니다. 진행하기 이전 이곳을 참고하시며 진행하시기 바랍니다.
+TransPiler를 통해 C#를 빌드하면 만들어지는 중간코드를 수정할 수 있습니다. prefix를 통해 통째로 코드를 가로채거나 또는 후위에 붙여서 수정할 수 없다면 TransPiler를 통해 기존의 코드를 수정할 수 있습니다.  
 [OpCodes](https://msdn.microsoft.com/ko-kr/library/system.reflection.emit.opcodes_fields(v=vs.110).aspx)
 
 기존 `BiomeWorker_Desert`의 IL코드
