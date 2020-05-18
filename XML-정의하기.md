@@ -128,7 +128,7 @@
     <ThingDef ParentName="BaseHumanMakeableGun">
         <defName>PlagueGun</defName>
         <label>plagueGun</label>
-        <description>When you Hit, Di-Jim. Go Jim go</description>
+        <description>When hit the target, Go to Heroes of the storm.</description>
            ...
     </ThingDef>
 ```
@@ -148,7 +148,8 @@
     </ThingDef>
 ```
 좋습니다. 이제 당신의 커스텀 역병총과 역병탄이 만들어졌습니다.  
-하지만 이것은 이름과 숫자가 조금 바뀐 **일반 총** 일뿐 아직은 특별한 기능을 갖고 있지 않습니다.
+PlagueGun의 defaultProjectile 항목도 잊지말고 새로 만든 PlagueGun_Bullet을 적어 연결을 해줍니다.
+하지만 이것은 이름과 숫자만 조금 바뀐 **일반 총** 일뿐 아직은 특별한 기능을 갖고 있지 않습니다.
 
 다음 문서에서 이 커스텀 총에 특별한 기능을 부여할 것 입니다.  
   
